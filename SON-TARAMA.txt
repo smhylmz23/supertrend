@@ -1,22 +1,23 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 3 hisse ===
+=== AL SINYALI: 2 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  IZMDC      6.69    +1.98         5.57           26.325.023   02.12.2026
-  OTTO      91.85    +2.06        68.45           24.141.303   02.12.2026
-  KNFRT      7.64    +6.11         5.98           17.611.881   02.12.2026
+  KTLEV      9.15    +9.98         6.30        2.426.650.730   03.12.2026
+  POLHO     17.02    +9.95        13.96            5.627.782   03.12.2026
 
-=== SAT SINYALI: 6 hisse ===
+=== SAT SINYALI: 8 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  NETCD     77.50    -4.44        93.28          173.064.940   02.12.2026
-  CATES     25.04    -4.79        33.38           55.676.190   02.12.2026
-  PNLSN     28.86    -4.06        33.74           12.387.029   02.12.2026
-  CUSAN     14.85    -4.56        18.45           11.317.794   02.12.2026
-  YESIL      0.66    -4.35         0.78            5.782.257   02.12.2026
-  IHYAY      0.80    -5.88         1.02            1.834.251   02.12.2026
+  TEHOL      2.03    -7.31         3.02           97.743.564   03.12.2026
+  PKART      5.05    -7.00         6.87           36.577.695   03.12.2026
+  KAPLM     98.00    -2.78       130.71           25.792.914   03.12.2026
+  TATEN      3.35    -3.46         4.03           22.996.289   03.12.2026
+  A1YEN      1.25    -3.85         1.55           22.924.528   03.12.2026
+  SOKE       6.30    -4.11         7.19           17.201.867   03.12.2026
+  MNDRS      8.25    -2.71         9.33            5.260.514   03.12.2026
+  DNISI      3.47    -3.61         4.10            3.843.355   03.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:IZMDC,BIST:OTTO,BIST:KNFRT
+  BIST:KTLEV,BIST:POLHO
 
-CSV yazildi: sonuclar\supertrend_2026-12-02.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-03.csv  (Excel ile acilabilir)
