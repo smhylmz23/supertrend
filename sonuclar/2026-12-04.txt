@@ -1,0 +1,27 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 6 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  AKFIS     17.23    +5.90        14.18          228.911.319   04.12.2026
+  AHGAZ     46.82    +1.25        42.37          140.059.829   04.12.2026
+  DZGYO      7.50    +1.49         6.43           86.993.265   04.12.2026
+  INVES    727.00    +9.98       606.45           33.330.769   04.12.2026
+  MAKTK      5.83   +10.00         4.74           19.154.821   04.12.2026
+  PRKAB     20.36    +9.99        17.00            9.098.253   04.12.2026
+
+=== SAT SINYALI: 8 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  AKSA      10.20    -0.97        11.60          121.090.810   04.12.2026
+  BSOKE      5.41    -7.36         7.48          111.501.058   04.12.2026
+  PATEK      7.52    -4.81         9.70           58.558.541   04.12.2026
+  PAHOL      0.70    -2.78         0.84           31.233.617   04.12.2026
+  ADESE      0.44    -2.22         0.52           23.808.726   04.12.2026
+  YAPRK      6.69    -1.18         7.86            7.418.474   04.12.2026
+  OYYAT     20.60    -1.90        24.09            5.880.455   04.12.2026
+  EMNIS    128.50    -3.38       140.83              245.564   04.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:AKFIS,BIST:AHGAZ,BIST:DZGYO,BIST:INVES,BIST:MAKTK,BIST:PRKAB
+
+CSV yazildi: sonuclar\supertrend_2026-12-04.csv  (Excel ile acilabilir)
