@@ -1,79 +1,79 @@
 
 BIST KONFLUANS TARAYICI  —  TradingView gostergelerinizin birebir karsiligi
 
-=== TUM HISSELER : 593 hisse ===
+=== TUM HISSELER : 594 hisse ===
 
   HISSE   DURUM     SKOR  TRD  MOM  HCM  RISK UYM  ADX   RSI  KAPANIS   DEG%   OSILATOR
-  OZYSR  GUCLU AL    99   34   30   35    18   0   27    68     14.58    -1.4   4/6
-  DOCO   GUCLU AL    92   35   26   31    10   0   31    62  12900.00    -0.1   5/6
-  ENERY  izle        89   29   30   30    52   3   14    66     15.24    +0.4   5/6
-  RNPOL  GUCLU AL    89   28   30   31     0   0   25    64      2.31    -4.9   5/6
-  AHGAZ  AL          89   30   29   30     0   0   17    56     45.96    -1.8   4/6
-  AKFIS  AL          88   30   28   30     6   0   18    54     16.15    -6.3   4/6
-  CCOLA  AL          88   31   29   28    16   1   19    59     81.60    +0.4   4/6
-  ALARK  AL          87   30   29   29     0   0   17    56    107.90    -1.4   4/6
-  INVES  GUCLU AL    85   25   29   31     0   0   23    60    713.50    -1.9   6/6
-  BAHKM  AL          84   31   30   23    10   0   20    63    215.00   +10.0   3/6
-  HKTM   izle        80   25   30   25    32   3   17    62     13.06    +2.0   5/6
-  KRPLS  izle        79   27   26   26     0   0   15    48     10.23    -9.0   2/6
-  CELHA  AL          79   29   26   24     0   0   16    59     31.50    +0.3   2/6
-  THYAO  GUCLU AL    77   30   22   25     0   0   25    52    310.50    -2.1   2/6
-  BRSAN  izle        76   28   26   22    22   2   12    48    647.50    -2.9   2/6
-  MHRGY  AL          71   16   30   25     0   0   20    60      2.07    -5.5   5/6
-  DMLKT  izle        69   28   19   22     6   0   22    42      6.86    -0.1   0/6
-  METRO  izle        65   30   16   20    10   0   24    42      8.10    -6.9   1/6
-  POLHO  AL          63   15   30   18     0   0   29    66     17.55   +10.0   5/6
-  DZGYO  AL          62   18   27   17    22   2   25    51      7.08    -5.6   4/6
-  TAVHL  AL          61   25   21   15     0   0   16    49    286.00    -0.9   0/6
-  KNFRT  AL          61   14   29   17     0   0   27    66      8.82    +4.0   6/6
-  AKENR  izle        61   13   30   18    40   5   24    64      8.07    +9.9   6/6
-  DMSAS  izle        59   10   30   19     0   0   18    67      6.75    +7.1   5/6
-  EUKYO  izle        59   14   27   18    14   0   24    57      9.10    -2.2   6/6
-  INTEK  izle        59   15   26   18     0   0   32    59    163.30   +10.0   6/6
-  SMART  izle        58   20   28   10     6   0   32    57     17.59    -0.7   4/6
-  KRGYO  izle        58   26   16   17    32   3   15    44      3.24    -2.1   0/6
-  KTLEV  izle        57   14   25   18     0   0   26    66     11.06    +9.9   6/6
-  FZLGY  izle        56   12   26   18     0   0   32    63      7.68    +9.9   5/6
-  EPLAS  izle        56   11   29   16    10   1   17    58      5.40   +10.0   4/6
-  ASUZU  izle        56   12   25   18    10   0   23    51     38.86    -6.0   5/6
-  PGSUS  izle        54   19   20   15    16   1   27    47    146.60    -2.3   1/6
-  HUNER  izle        54   16   24   13     0   0   22    49      3.75    +1.4   3/6
-  KERVN  izle        54   20   25    8     8   0   14    54      6.47    +4.4   5/6
-  IHEVA  izle        53   18   27    8     0   0   25    53      1.66    -2.4   3/6
-  PAMEL  izle        53   11   24   18     0   0   20    53     40.10    +0.7   5/6
-  BRISA  izle        51   12   19   20    22   2   23    41     66.60    -7.7   2/6
-  YGGYO  izle        51    7   25   19     0   0   30    55    185.30    +1.0   6/6
-  OYLUM  izle        51    9   27   15    22   2   19    54      6.45    -1.5   3/6
-  SAFKR  izle        50    1   27   23     0   0   19    55     13.26    +5.5   5/6
-  EGEGY  izle        50   10   28   12     0   0   18    57     18.78    -0.1   4/6
-  ZRGYO  izle        50   11   28   12    14   0   19    55     18.19    +0.7   3/6
-  VERUS  izle        50    8   26   15    32   3   17    51    482.50    -4.8   5/6
-  ARFYE  izle        49   15   26    8     8   0   33    61     12.39    -0.8   5/6
-  ENTRA  izle        48   13   21   14    16   1   12    46      4.46    -1.8   0/6
-  PKENT  izle        48   19   20    8     0   0   28    47    106.20    -3.1   1/6
-  SANFM  izle        48   13   27    8     0   0   24    57      5.28    -2.2   4/6
-  FONET  izle        47    8   20   19     0   0   13    47      3.81    +1.1   1/6
-  ALCAR  izle        47    1   28   18     6   0   13    61    613.50    +7.1   5/6
-  MZHLD  izle        47    2   26   18     0   0   18    57      3.93    +9.8   4/6
-  DURDO  izle        47   23   16    8    10   1   19    45      5.45    +0.4   0/6
-  TUPRS  izle        47   14   21   11     0   0   21    46    332.50    -0.7   3/6
-  ACSEL  izle        46    3   25   18    18   0   20    53     84.10    +0.6   5/6
-  BIGEN  izle        46   15   23    8     0   0   32    67     24.96   +10.0   6/6
-  GARAN  izle        45   16   17   12    16   1   18    44    137.10    -1.7   0/6
-  TCKRC  izle        44   13   19   12     0   0   12    46    114.80    -5.5   1/6
-  BLUME  izle        43    9   25   10    10   0   17    48     29.46    -3.7   1/6
-  IZMDC  izle        43    9   23   11     0   0   23    46      6.08    -8.8   3/6
-  MAKTK  izle        43   14   19   10     0   0   27    46      5.25    -9.9   4/6
-  ... ve 533 hisse daha (tamami Excel dosyasinda)
+  OZYSR  GUCLU AL    99   34   30   35    26   0   27    71     14.88    +2.1   4/6
+  RNPOL  GUCLU AL    90   28   30   32     0   0   25    66      2.36    +2.2   5/6
+  AKFIS  AL          88   30   28   30    14   0   17    54     16.25    +0.6   3/6
+  MHRGY  GUCLU AL    87   22   30   35    10   0   20    66      2.21    +6.8   5/6
+  DOCO   GUCLU AL    87   35   26   26    10   0   30    64  13032.50    +1.0   5/6
+  CCOLA  AL          85   29   28   29    16   1   18    53     79.80    -2.2   3/6
+  BAHKM  AL          84   31   30   23    16   0   20    60    209.30    -2.7   3/6
+  ENERY  izle        84   29   30   25    52   3   15    67     15.34    +0.7   5/6
+  HKTM   izle        84   25   30   29    32   3   17    64     13.32    +2.0   5/6
+  AHGAZ  AL          83   30   30   24     0   0   16    58     46.42    +1.0   4/6
+  INVES  GUCLU AL    78   26   28   24     0   0   24    58    710.00    -0.5   6/6
+  POLHO  GUCLU AL    76   25   30   21    18   0   32    72     19.30   +10.0   5/6
+  THYAO  AL          73   26   22   25     6   0   23    51    309.50    -0.3   1/6
+  CELHA  AL          71   28   24   19     0   0   15    55     31.14    -1.1   1/6
+  FZLGY  izle        71   12   30   29    10   0   33    69      8.44    +9.9   6/6
+  KRPLS  izle        71   27   21   23     0   0   14    48     10.21    -0.2   1/6
+  DMSAS  AL          70   11   30   29     0   0   19    70      6.89    +2.1   5/6
+  PKENT  AL          68   19   28   20     0   0   27    55    116.80   +10.0   4/6
+  DMLKT  izle        67   28   20   19     6   0   22    44      6.87    +0.1   1/6
+  TAVHL  izle        65   23   20   22     6   0   15    46    282.75    -1.1   0/6
+  ALARK  izle        64   23   26   15     6   0   16    47    102.50    -5.0   2/6
+  KRONT  AL          60   15   27   18     6   0   33    59     17.29    +9.3   6/6
+  KTLEV  izle        60   14   28   18     0   0   28    70     12.16    +9.9   6/6
+  EGEGY  izle        59   10   29   19     8   0   18    62     19.55    +4.1   5/6
+  INTEK  izle        58   15   25   18     0   0   31    56    160.00    -2.0   6/6
+  MPARK  izle        58   14   22   21     0   0   14    50    424.50    +3.3   1/6
+  HUNER  izle        57   18   27   12     0   0   21    52      3.83    +2.1   4/6
+  MACKO  izle        57   13   25   18     6   0   26    55     23.24    +9.3   6/6
+  BRSAN  izle        56   26   17   13    22   2   12    44    635.00    -1.9   0/6
+  EPLAS  izle        56   10   27   18    10   1   18    53      5.14    -4.8   4/6
+  AKENR  izle        54   13   26   14    58   5   26    54      7.27    -9.9   6/6
+  SMART  izle        53   20   28    5     6   0   32    55     17.27    -1.8   4/6
+  IHEVA  izle        53   18   27    8     0   0   24    53      1.67    +0.6   3/6
+  MOBTL  izle        53    9   26   18     0   0   15    55      9.28    +4.0   5/6
+  EUKYO  izle        53   15   27   11     8   0   24    58      9.16    +0.7   6/6
+  DZGYO  izle        53   18   16   19    22   2   25    43      6.69    -5.5   1/6
+  KNFRT  izle        52   14   30    8     0   0   28    68      9.07    +2.8   6/6
+  DURDO  izle        51   23   20    8    10   1   19    46      5.48    +0.6   1/6
+  ARFYE  izle        50   15   24   12     0   0   32    51     11.61    -6.3   4/6
+  PAMEL  izle        50   11   21   18     0   0   20    47     38.02    -5.2   5/6
+  ZRGYO  izle        49   10   27   12     6   0   18    52     18.03    -0.9   2/6
+  KERVN  izle        49   17   24    8     0   0   13    49      6.30    -2.6   4/6
+  GARAN  izle        49   16   17   16    16   1   18    44    136.90    -0.1   0/6
+  TOASO  izle        48    8   27   13     6   0   15    54    251.75    +1.8   5/6
+  ETILR  izle        47   12   18   18     0   0   30    48      5.62   +10.0   5/6
+  MSGYO  izle        47    9   20   18     0   0   19    46      4.07    +4.1   2/6
+  BIGEN  izle        47   15   24    8     8   0   33    70     27.44    +9.9   6/6
+  ALCAR  izle        46    1   27   18     6   0   14    57    602.50    -1.8   5/6
+  MAKTK  izle        46   13   21   12     0   0   26    47      5.32    +1.3   4/6
+  BRISA  izle        46   12   20   15    22   2   22    46     68.20    +2.4   2/6
+  MZHLD  izle        45    2   25   18     0   0   18    52      3.81    -3.1   5/6
+  FRIGO  izle        45   13   20   12     0   0   13    47      2.16    +1.9   0/6
+  PGSUS  izle        44   18   19    6    16   1   26    46    145.60    -0.7   1/6
+  TKNSA  izle        44   14   20   10     0   0   28    46     11.12    +0.1   3/6
+  SERNT  izle        43    0   25   18     0   0   12    56      5.22    +5.5   5/6
+  IZMDC  izle        43    9   24   10     0   0   22    51      6.31    +3.8   3/6
+  GMTAS  izle        43   13   25    4     0   0   13    49     46.44    +0.4   2/6
+  ACSEL  izle        43    2   23   18     6   0   18    47     79.70    -5.2   4/6
+  ENTRA  izle        43   14   23    6    16   1   13    50      4.52    +1.3   2/6
+  ONCSM  izle        41    8   23   10     6   0   13    51     96.15    +6.7   4/6
+  ... ve 534 hisse daha (tamami Excel dosyasinda)
 
-BUGUN YENI SINYAL VEREN: POLHO, KNFRT
+BUGUN YENI SINYAL VEREN: MHRGY, POLHO, PKENT, KRONT
 
 TradingView listesine yapistirmak icin:
-  BIST:OZYSR,BIST:DOCO,BIST:ENERY,BIST:RNPOL,BIST:AHGAZ,BIST:AKFIS,BIST:CCOLA,BIST:ALARK,BIST:INVES,BIST:BAHKM,BIST:HKTM,BIST:KRPLS,BIST:CELHA,BIST:THYAO,BIST:BRSAN,BIST:MHRGY,BIST:DMLKT,BIST:METRO,BIST:POLHO,BIST:DZGYO,BIST:TAVHL,BIST:KNFRT,BIST:AKENR,BIST:DMSAS,BIST:EUKYO,BIST:INTEK,BIST:SMART,BIST:KRGYO,BIST:KTLEV,BIST:FZLGY,BIST:EPLAS,BIST:ASUZU,BIST:PGSUS,BIST:HUNER,BIST:KERVN,BIST:IHEVA,BIST:PAMEL,BIST:BRISA,BIST:YGGYO,BIST:OYLUM
+  BIST:OZYSR,BIST:RNPOL,BIST:AKFIS,BIST:MHRGY,BIST:DOCO,BIST:CCOLA,BIST:BAHKM,BIST:ENERY,BIST:HKTM,BIST:AHGAZ,BIST:INVES,BIST:POLHO,BIST:THYAO,BIST:CELHA,BIST:FZLGY,BIST:KRPLS,BIST:DMSAS,BIST:PKENT,BIST:DMLKT,BIST:TAVHL,BIST:ALARK,BIST:KRONT,BIST:KTLEV,BIST:EGEGY,BIST:INTEK,BIST:MPARK,BIST:HUNER,BIST:MACKO,BIST:BRSAN,BIST:EPLAS,BIST:AKENR,BIST:SMART,BIST:IHEVA,BIST:MOBTL,BIST:EUKYO,BIST:DZGYO,BIST:KNFRT,BIST:DURDO,BIST:ARFYE,BIST:PAMEL
 
-Not: 32 hisse 200 gunluk EMA icin yeterli gecmise sahip degil.
+Not: 31 hisse 200 gunluk EMA icin yeterli gecmise sahip degil.
 
-Excel dosyasi: sonuclar\konfluans_2026-12-07.csv  (593 satir, 34 sutun)
+Excel dosyasi: sonuclar\konfluans_2026-12-08.csv  (594 satir, 34 sutun)
 
-Sade liste  : sonuclar\firsatlar_2026-12-07.csv
+Sade liste  : sonuclar\firsatlar_2026-12-08.csv
 Renkli sayfa: index.html
