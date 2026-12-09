@@ -1,0 +1,19 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 4 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  FZLGY      9.28    +9.95         6.99        1.027.676.322   09.12.2026
+  SARAE     41.00    +9.98        29.96          979.013.006   09.12.2026
+  RTALB      2.03    +7.98         1.71          110.341.639   09.12.2026
+  ANGEN      6.31    +8.42         5.38           38.136.895   09.12.2026
+
+=== SAT SINYALI: 2 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  TBORG    109.40    -1.44       119.54           14.507.315   09.12.2026
+  KERVN      5.76   -10.00         6.50            3.052.696   09.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:FZLGY,BIST:SARAE,BIST:RTALB,BIST:ANGEN
+
+CSV yazildi: sonuclar\supertrend_2026-12-09.csv  (Excel ile acilabilir)
