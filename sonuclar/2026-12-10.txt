@@ -1,0 +1,24 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 3 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  ETILR      6.54    +9.92         4.85           69.428.450   10.12.2026
+  TATGD     14.77    +4.38        12.87           53.759.521   10.12.2026
+  ALCAR    621.00    +1.72       534.24           23.791.131   10.12.2026
+
+=== SAT SINYALI: 8 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  BAHKM    179.10   -10.00       247.26          259.880.906   10.12.2026
+  ONCSM      7.40   -92.30        50.95          145.674.654   10.12.2026
+  MCARD     96.50    -3.02       118.86          130.525.707   10.12.2026
+  GZNMI     19.86    -5.43        27.08          116.881.184   10.12.2026
+  BUCIM      1.60   -59.08         2.63           41.805.256   10.12.2026
+  INVES    640.00    -5.40       755.11           26.028.800   10.12.2026
+  TKNSA     10.72    -1.92        12.80           15.636.235   10.12.2026
+  AVGYO     13.00    -5.25        15.65            5.681.741   10.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:ETILR,BIST:TATGD,BIST:ALCAR
+
+CSV yazildi: sonuclar\supertrend_2026-12-10.csv  (Excel ile acilabilir)

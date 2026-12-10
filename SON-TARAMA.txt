@@ -1,19 +1,24 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 4 hisse ===
+=== AL SINYALI: 3 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  FZLGY      9.28    +9.95         6.99        1.027.676.322   09.12.2026
-  SARAE     41.00    +9.98        29.96          979.013.006   09.12.2026
-  RTALB      2.03    +7.98         1.71          110.341.639   09.12.2026
-  ANGEN      6.31    +8.42         5.38           38.136.895   09.12.2026
+  ETILR      6.54    +9.92         4.85           69.428.450   10.12.2026
+  TATGD     14.77    +4.38        12.87           53.759.521   10.12.2026
+  ALCAR    621.00    +1.72       534.24           23.791.131   10.12.2026
 
-=== SAT SINYALI: 2 hisse ===
+=== SAT SINYALI: 8 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  TBORG    109.40    -1.44       119.54           14.507.315   09.12.2026
-  KERVN      5.76   -10.00         6.50            3.052.696   09.12.2026
+  BAHKM    179.10   -10.00       247.26          259.880.906   10.12.2026
+  ONCSM      7.40   -92.30        50.95          145.674.654   10.12.2026
+  MCARD     96.50    -3.02       118.86          130.525.707   10.12.2026
+  GZNMI     19.86    -5.43        27.08          116.881.184   10.12.2026
+  BUCIM      1.60   -59.08         2.63           41.805.256   10.12.2026
+  INVES    640.00    -5.40       755.11           26.028.800   10.12.2026
+  TKNSA     10.72    -1.92        12.80           15.636.235   10.12.2026
+  AVGYO     13.00    -5.25        15.65            5.681.741   10.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:FZLGY,BIST:SARAE,BIST:RTALB,BIST:ANGEN
+  BIST:ETILR,BIST:TATGD,BIST:ALCAR
 
-CSV yazildi: sonuclar\supertrend_2026-12-09.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-10.csv  (Excel ile acilabilir)

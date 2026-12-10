@@ -6,7 +6,7 @@
 <meta name="description" content="BIST hisselerinin konfluans skoru ve osilatör durumu — her iş günü 18:45'te yenilenir.">
 <meta name="theme-color" content="#0B0C0E">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
-<title>BIST Günlük Tarama — 09.12.2026</title>
+<title>BIST Günlük Tarama — 10.12.2026</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B0C0E'/><path d='M7 21l5-6 4 3 9-10' stroke='%2334D07F' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,41 +226,41 @@
   <div class="kutu kutu-baslik">
     <div>
       <h1>BIST Günlük Tarama</h1>
-      <p class="altbaslik"><b>09.12.2026</b> kapanışı · konfluans sistemi + osilatör paneli</p>
+      <p class="altbaslik"><b>10.12.2026</b> kapanışı · konfluans sistemi + osilatör paneli</p>
     </div>
   </div>
-  <div class="kutu vurgu"><div class="sayac"><span class="n">4</span><span class="e">Güçlü al</span></div></div>
-  <div class="kutu"><div class="sayac"><span class="n">15</span><span class="e">Al</span></div></div>
-  <div class="kutu"><div class="sayac"><span class="n">19</span><span class="e">İzle</span></div></div>
-  <div class="kutu"><div class="sayac"><span class="n">38</span><span class="e">Taranan</span></div></div>
+  <div class="kutu vurgu"><div class="sayac"><span class="n">5</span><span class="e">Güçlü al</span></div></div>
+  <div class="kutu"><div class="sayac"><span class="n">16</span><span class="e">Al</span></div></div>
+  <div class="kutu"><div class="sayac"><span class="n">20</span><span class="e">İzle</span></div></div>
+  <div class="kutu"><div class="sayac"><span class="n">41</span><span class="e">Taranan</span></div></div>
   
   <div class="uyari" id="bayatUyari" hidden><b>Bu liste son kapanışa ait olmayabilir.</b><span id="bayatMetin"></span></div>
 </section>
 
 <nav class="kontrol" aria-label="Filtreler">
   <div class="suzgec">
-    <button data-g="guclu" aria-pressed="true">Güçlü al <b>4</b></button>
-    <button data-g="al" aria-pressed="true">Al <b>15</b></button>
-    <button data-g="izle" aria-pressed="false">İzle <b>19</b></button>
+    <button data-g="guclu" aria-pressed="true">Güçlü al <b>5</b></button>
+    <button data-g="al" aria-pressed="true">Al <b>16</b></button>
+    <button data-g="izle" aria-pressed="false">İzle <b>20</b></button>
     <button id="tumuBtn">Tümü</button>
     <span class="ayrac"></span>
     <button data-s="1" aria-pressed="false" title="Supertrend'in tam bugün yukarı döndüğü hisseler">Bugün ST al <b>3</b></button>
     <button data-th="1" aria-pressed="false" title="Günü artıda kapatmış, hacmi 500 binin üzerinde, göreceli hacmi 1.5×'ten yüksek, SMA20 &gt; SMA50 ve fiyatı EMA9 üzerinde olanlar">Trend + hacim <b>2</b></button>
     <button data-da="1" aria-pressed="false" title="RSI son 5 günde 30'u yukarı kesmiş, Stokastik %K &gt; %D, MACD sinyal hattının üzerinde ve 30 günlük ortalama hacmi 300 binin üzerinde olanlar">Dip avcılığı <b>0</b></button>
-    <button data-tm="1" aria-pressed="false" title="PD/DD, ROE, net marj ve borç/özkaynak — piyasa medyanına göre çoğunlukla iyi olanlar">Temel pozitif <b>10</b></button>
-    <button data-bl="1" aria-pressed="false" title="Son çeyrek gelir ve net kâr büyümesi — piyasa medyanının üzerinde olanlar">Bilanço pozitif <b>10</b></button>
-    <button data-hb="1" aria-pressed="false" title="Son 3 analist tavsiyesi ağırlıklı olarak AL / Endeks Üstü olanlar">Haber pozitif <b>7</b></button>
+    <button data-tm="1" aria-pressed="false" title="PD/DD, ROE, net marj ve borç/özkaynak — piyasa medyanına göre çoğunlukla iyi olanlar">Temel pozitif <b>11</b></button>
+    <button data-bl="1" aria-pressed="false" title="Son çeyrek gelir ve net kâr büyümesi — piyasa medyanının üzerinde olanlar">Bilanço pozitif <b>11</b></button>
+    <button data-hb="1" aria-pressed="false" title="Son 3 analist tavsiyesi ağırlıklı olarak AL / Endeks Üstü olanlar">Haber pozitif <b>8</b></button>
     <button id="canliBtn" type="button" aria-pressed="false" title="Borsa açıkken hisselerin o anki fiyatını ve Supertrend yönünü gösterir">◉ Canlı</button>
     <button data-r="1" aria-pressed="false">★ Radarım <b id="radarSayi">0</b></button>
     <button id="senkronBtn" type="button" title="Yıldızladığınız hisseleri telefon ve bilgisayar arasında eşitleyin">⇄ Senkron</button>
     <span class="ayrac"></span>
     <select id="endekssec" aria-label="Endeks">
       <option value="">Tüm endeksler</option>
-      <optgroup label="Ana endeksler"><option value="XU030">BIST 30 (3)</option><option value="XU050">BIST 50 (7)</option><option value="XU100">BIST 100 (9)</option><option value="XYUZO">BIST 100-30 (6)</option><option value="XELOT">BIST 50-30 (4)</option><option value="XYLDZ">Yıldız Pazar (14)</option><option value="XBANA">Ana Pazar (24)</option><option value="XTUMY">BIST Tüm-100 (27)</option><option value="XUTUM">BIST Tüm (36)</option></optgroup><optgroup label="Sektör endeksleri"><option value="XUMAL">Mali (10)</option><option value="XUSIN">Sınai (15)</option><option value="XUHIZ">Hizmetler (9)</option><option value="XUTEK">Teknoloji (2)</option><option value="XBLSM">Bilişim (2)</option><option value="XGIDA">Gıda &amp; İçecek (1)</option><option value="XKMYA">Kimya, Petrol, Plastik (5)</option><option value="XMESY">Metal Eşya &amp; Makine (3)</option><option value="XMANA">Ana Metal (5)</option><option value="XELKT">Elektrik (5)</option><option value="XINSA">İnşaat (1)</option><option value="XULAS">Ulaştırma (1)</option><option value="XTRZM">Turizm (2)</option><option value="XYORT">Yatırım Ortaklıkları (1)</option><option value="XGMYO">Gayrimenkul Yat. Ort. (5)</option><option value="XHOLD">Holding &amp; Yatırım (4)</option></optgroup><optgroup label="Tema endeksleri"><option value="XTMTU">Temettü (5)</option><option value="XTM25">Temettü 25 (2)</option><option value="XUSRD">Sürdürülebilirlik (8)</option><option value="XSD25">Sürdürülebilirlik 25 (3)</option><option value="XKURY">Kurumsal Yönetim (8)</option><option value="XHARZ">Halka Arz (3)</option><option value="XKOBI">KOBİ Sanayi (4)</option><option value="XKTUM">Katılım Tüm (18)</option><option value="XK100">Katılım 100 (5)</option><option value="XK050">Katılım 50 (3)</option><option value="XK030">Katılım 30 (2)</option><option value="XKTMT">Katılım Temettü (2)</option><option value="XSRDK">Katılım Sürdürülebilirlik (1)</option><option value="X10XB">Likit 10 (banka dışı) (1)</option></optgroup><optgroup label="Şehir endeksleri"><option value="XSIST">İstanbul (16)</option><option value="XSANK">Ankara (2)</option><option value="XSIZM">İzmir (2)</option><option value="XSKOC">Kocaeli (4)</option><option value="XSBUR">Bursa (1)</option><option value="XSKAY">Kayseri (1)</option><option value="XSANT">Antalya (1)</option></optgroup>
+      <optgroup label="Ana endeksler"><option value="XU030">BIST 30 (4)</option><option value="XU050">BIST 50 (8)</option><option value="XU100">BIST 100 (10)</option><option value="XYUZO">BIST 100-30 (6)</option><option value="XELOT">BIST 50-30 (4)</option><option value="XYLDZ">Yıldız Pazar (14)</option><option value="XBANA">Ana Pazar (27)</option><option value="XTUMY">BIST Tüm-100 (30)</option><option value="XUTUM">BIST Tüm (40)</option></optgroup><optgroup label="Sektör endeksleri"><option value="XUMAL">Mali (9)</option><option value="XUSIN">Sınai (19)</option><option value="XUHIZ">Hizmetler (10)</option><option value="XUTEK">Teknoloji (2)</option><option value="XBLSM">Bilişim (2)</option><option value="XGIDA">Gıda &amp; İçecek (2)</option><option value="XKMYA">Kimya, Petrol, Plastik (4)</option><option value="XMESY">Metal Eşya &amp; Makine (5)</option><option value="XMANA">Ana Metal (6)</option><option value="XELKT">Elektrik (4)</option><option value="XINSA">İnşaat (1)</option><option value="XULAS">Ulaştırma (2)</option><option value="XTRZM">Turizm (2)</option><option value="XMADN">Madencilik (1)</option><option value="XGMYO">Gayrimenkul Yat. Ort. (5)</option><option value="XHOLD">Holding &amp; Yatırım (3)</option></optgroup><optgroup label="Tema endeksleri"><option value="XTMTU">Temettü (6)</option><option value="XTM25">Temettü 25 (2)</option><option value="XUSRD">Sürdürülebilirlik (10)</option><option value="XSD25">Sürdürülebilirlik 25 (4)</option><option value="XKURY">Kurumsal Yönetim (10)</option><option value="XHARZ">Halka Arz (2)</option><option value="XKOBI">KOBİ Sanayi (3)</option><option value="XKTUM">Katılım Tüm (17)</option><option value="XK100">Katılım 100 (6)</option><option value="XK050">Katılım 50 (3)</option><option value="XK030">Katılım 30 (2)</option><option value="XKTMT">Katılım Temettü (2)</option><option value="XSRDK">Katılım Sürdürülebilirlik (1)</option><option value="X10XB">Likit 10 (banka dışı) (2)</option></optgroup><optgroup label="Şehir endeksleri"><option value="XSIST">İstanbul (18)</option><option value="XSANK">Ankara (2)</option><option value="XSIZM">İzmir (2)</option><option value="XSKOC">Kocaeli (4)</option><option value="XSBUR">Bursa (2)</option><option value="XSKAY">Kayseri (1)</option><option value="XSTKR">Tekirdağ (2)</option></optgroup>
     </select>
     <select id="sektorsec" aria-label="Sektör">
       <option value="">Tüm sektörler</option>
-      <option value="Finance">Finans (9)</option><option value="Utilities">Enerji &amp; Altyapı (5)</option><option value="Producer Manufacturing">Üretim &amp; Makine (4)</option><option value="Consumer Durables">Dayanıklı Tüketim (3)</option><option value="Non-Energy Minerals">Madencilik &amp; Çimento (3)</option><option value="Consumer Non-Durables">Gıda &amp; Dayanıksız Tüketim (3)</option><option value="Consumer Services">Tüketici Hizmetleri (2)</option><option value="Process Industries">Kimya &amp; Temel Sanayi (2)</option><option value="Transportation">Ulaştırma (2)</option><option value="Health Technology">Sağlık Teknolojisi (2)</option><option value="Technology Services">Teknoloji Hizmetleri (1)</option><option value="Communications">İletişim (1)</option><option value="Industrial Services">Sanayi Hizmetleri (1)</option>
+      <option value="Producer Manufacturing">Üretim &amp; Makine (7)</option><option value="Finance">Finans (7)</option><option value="Utilities">Enerji &amp; Altyapı (4)</option><option value="Consumer Non-Durables">Gıda &amp; Dayanıksız Tüketim (4)</option><option value="Consumer Services">Tüketici Hizmetleri (3)</option><option value="Transportation">Ulaştırma (3)</option><option value="Consumer Durables">Dayanıklı Tüketim (3)</option><option value="Non-Energy Minerals">Madencilik &amp; Çimento (3)</option><option value="Process Industries">Kimya &amp; Temel Sanayi (3)</option><option value="Communications">İletişim (1)</option><option value="Technology Services">Teknoloji Hizmetleri (1)</option><option value="Commercial Services">Ticari Hizmetler (1)</option><option value="Industrial Services">Sanayi Hizmetleri (1)</option>
     </select>
     <select id="sirasec" aria-label="Sıralama">
       <option value="varsayilan">Karar sırası</option>
@@ -280,7 +280,7 @@
 
 <main id="liste">
 <p id="bosMesaj" class="bos">Seçili grupta gösterilecek hisse yok.</p>
-<article class="kart guclu" data-durum="guclu" data-ad="DOCO" data-sira="0" data-skor="100.00" data-risk="20" data-pot="0.00" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="yok" data-sk="Consumer Services" data-ex="XTUMY XUTUM XTRZM XUHIZ XBANA XUSRD" data-mv="pozitif">
+<article class="kart guclu" data-durum="guclu" data-ad="DOCO" data-sira="0" data-skor="100.00" data-risk="20" data-pot="0.15" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="yok" data-sk="Consumer Services" data-ex="XTUMY XUTUM XTRZM XUHIZ XBANA XUSRD" data-mv="pozitif">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">DOCO</h3>
@@ -296,51 +296,25 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">20</dd></div>
-    <div><dt>Potansiyel</dt><dd class="notr">zirve</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+0.1%</dd></div>
     <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 4.98 (medyan 0.72) · ROE +25% (medyan +1%) · Net marj +5% (medyan +0%) · Borç/Özkaynak 0.45 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 4.97 (medyan 0.72) · ROE +25% (medyan +1%) · Net marj +5% (medyan +0%) · Borç/Özkaynak 0.45 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +52% → iyi · Bir önceki çeyreğe göre: net kâr +19% → normal · Gelir (yıllık) +28% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
     <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: • Do&amp;CO'nun net kar marjı 2026/2027 mali yılının ilk yarısında %5,0 olarak gerçekleşti (önceki yıl: %4,3)"><i></i>Haber</span>
     <span class="rozet d-pozitif" title="Aralık ayında son 16 yılın 12'inde yükselmiş (%75)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart guclu" data-durum="guclu" data-ad="POLHO" data-sira="1" data-skor="85.72" data-risk="30" data-pot="10.83" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Process Industries" data-ex="XTUMY XUTUM XHOLD XUMAL XK100 XKTUM XYLDZ XK050 XUSRD XKURY XSKOC XSRDK" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">POLHO</h3>
-      <span class="etiket e-guclu">GÜÇLÜ AL</span>
-    </div>
-    <span class="skor">86</span>
-  </div>
-  <div class="olcek"><i style="width:85.72302380403954%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="POLHO radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-orta">30</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+10.8%</dd></div>
-    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.03 (medyan 0.72) · ROE -13% (medyan +1%) · Net marj -32% (medyan +0%) · Borç/Özkaynak 0.16 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -944% → kötü · Bir önceki çeyreğe göre: net kâr -225% → kötü · Gelir (yıllık) +14% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: POLHO Polisan Holding konsolide bilanço 2026 9 aylık net zararı 1,879,298,772 TL (Önceki: 730,068,026 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 14 yılın 7'inde yükselmiş (%50)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart guclu" data-durum="guclu" data-ad="OZYSR" data-sira="2" data-skor="83.19" data-risk="10" data-pot="3.81" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMANA XSIST XKTUM XBANA" data-mv="yok">
+<article class="kart guclu" data-durum="guclu" data-ad="OZYSR" data-sira="1" data-skor="91.71" data-risk="10" data-pot="3.60" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMANA XSIST XKTUM XBANA" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">OZYSR</h3>
       <span class="etiket e-guclu">GÜÇLÜ AL</span>
     </div>
-    <span class="skor">83</span>
+    <span class="skor">92</span>
   </div>
-  <div class="olcek"><i style="width:83.18913537334913%"></i></div>
+  <div class="olcek"><i style="width:91.70708559048592%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -348,7 +322,7 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+3.8%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+3.6%</dd></div>
     <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
@@ -358,7 +332,33 @@
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 2 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart guclu" data-durum="guclu" data-ad="RNPOL" data-sira="3" data-skor="79.64" data-risk="0" data-pot="10.26" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="negatif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XKMYA XSKAY" data-mv="yok">
+<article class="kart guclu" data-durum="guclu" data-ad="ETILR" data-sira="2" data-skor="85.36" data-risk="0" data-pot="20.49" data-osc="6" data-st="1" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Consumer Services" data-ex="XTUMY XUTUM XTRZM XUHIZ XSIST XBANA" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">ETILR<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
+      <span class="etiket e-guclu">GÜÇLÜ AL</span>
+    </div>
+    <span class="skor">85</span>
+  </div>
+  <div class="olcek"><i style="width:85.36342875131291%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ETILR radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+20.5%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 3.03 (medyan 0.72) · ROE -15% (medyan +1%) · Net marj -3% (medyan +0%) · Borç/Özkaynak 1.21 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -856% → kötü · Bir önceki çeyreğe göre: net kâr -27% → normal · Gelir (yıllık) +45% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 3 — Son başlık: Etiler Gıda, Dubai'de kurulu bağlı ortaklığı Etiler General Trading'i sattı"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 14 yılın 5'inde yükselmiş (%36)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart guclu" data-durum="guclu" data-ad="RNPOL" data-sira="3" data-skor="80.21" data-risk="8" data-pot="8.86" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="negatif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XKMYA XSKAY" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">RNPOL</h3>
@@ -366,129 +366,155 @@
     </div>
     <span class="skor">80</span>
   </div>
-  <div class="olcek"><i style="width:79.6424928876068%"></i></div>
+  <div class="olcek"><i style="width:80.20739046313689%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="RNPOL radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+10.3%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+8.9%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.15 (medyan 0.72) · ROE +5% (medyan +1%) · Net marj +3% (medyan +0%) · Borç/Özkaynak 1.39 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.17 (medyan 0.72) · ROE +5% (medyan +1%) · Net marj +3% (medyan +0%) · Borç/Özkaynak 1.39 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -597% → kötü · Bir önceki çeyreğe göre: net kâr -119% → kötü · Gelir (yıllık) -3% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
     <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: • RNPOL Rainbow Polikarbonat Sanayi Ticaret  konsolide bilanço 2026 9 aylık net karı 48.185.336 TL (Önceki: 45.842.956 TL net zarar)"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 5 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="FZLGY" data-sira="4" data-skor="84.04" data-risk="28" data-pot="2.37" data-osc="6" data-st="1" data-th="1" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Consumer Durables" data-ex="XTUMY XUTUM XGMYO XUMAL XK100 XKTUM XYLDZ XBANA" data-mv="yok">
+<article class="kart guclu" data-durum="guclu" data-ad="THYAO" data-sira="4" data-skor="80.11" data-risk="6" data-pot="6.21" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="pozitif" data-sk="Transportation" data-ex="XU100 XU030 X100S XULAS XUTUM XU050 XUHIZ XSIST X100C XYLDZ X10XB XUSRD XSD25 X030S X030EA X030C STOXX:EDE15BP STOXX:EEBCP" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">FZLGY<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
-      <span class="etiket e-al">AL</span>
+      <h3 class="ad">THYAO</h3>
+      <span class="etiket e-guclu">GÜÇLÜ AL</span>
     </div>
-    <span class="skor">84</span>
+    <span class="skor">80</span>
   </div>
-  <div class="olcek"><i style="width:84.03931072089935%"></i></div>
+  <div class="olcek"><i style="width:80.11089862890466%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="FZLGY radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="THYAO radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-orta">28</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+2.4%</dd></div>
-    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+6.2%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 2.43 (medyan 0.72) · ROE -21% (medyan +1%) · Net marj -17% (medyan +0%) · Borç/Özkaynak 0.29 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -202% → kötü · Bir önceki çeyreğe göre: net kâr +78% → iyi · Gelir (yıllık) +891% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: FZLGY Fuzul Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 127,454,617 TL (Önceki: 272,061,707 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.42 (medyan 0.72) · ROE +13% (medyan +1%) · Net marj +10% (medyan +0%) · Borç/Özkaynak 0.90 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -67% → normal · Bir önceki çeyreğe göre: net kâr -10% → normal · Gelir (yıllık) +41% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: Endeks Üstü Getiri · AL · Endeks Üstü Getiri — Ortalama hedef fiyat 447.12 TL (+42%) — Son 7 günde 6 haber, 90 günde 97 — Son başlık: JPMorgan: THYAO için hedef fiyat 585 TL, tavsiye Endeks Üstü Getiri"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 13'inde yükselmiş (%54)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="AHGAZ" data-sira="5" data-skor="83.86" data-risk="0" data-pot="4.29" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XUHIZ XSIST XYUZO XK100 XKTUM X100C XYLDZ XK050 XK030 XK030EA" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="AHGAZ" data-sira="5" data-skor="84.51" data-risk="10" data-pot="3.50" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XUHIZ XSIST XYUZO XK100 XKTUM X100C XYLDZ XK050 XK030 XK030EA" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">AHGAZ</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">84</span>
+    <span class="skor">85</span>
   </div>
-  <div class="olcek"><i style="width:83.86125075003517%"></i></div>
+  <div class="olcek"><i style="width:84.50936283239083%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="AHGAZ radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+4.3%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+3.5%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 1.92 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +6% (medyan +0%) · Borç/Özkaynak 0.13 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 1.93 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +6% (medyan +0%) · Borç/Özkaynak 0.13 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +8% → normal · Bir önceki çeyreğe göre: net kâr -45% → normal · Gelir (yıllık) +252% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-notr" title="Son analist tavsiyeleri: AL — Ortalama hedef fiyat 65.00 TL (+38%) — Son 7 günde 0 haber, 90 günde 7 — Son başlık: Bilanço analizi -AHGAZ  (PhillipCapital)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Son analist tavsiyeleri: AL — Ortalama hedef fiyat 65.00 TL (+37%) — Son 7 günde 0 haber, 90 günde 7 — Son başlık: Bilanço analizi -AHGAZ  (PhillipCapital)"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 4 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="BRSAN" data-sira="6" data-skor="80.86" data-risk="22" data-pot="7.93" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Non-Energy Minerals" data-ex="XU100 X100S XUSIN XUTUM XMANA XU050 XSIST XYUZO X100C XYLDZ XELOT XELOC XELOS" data-mv="notr">
+<article class="kart al" data-durum="al" data-ad="TOASO" data-sira="6" data-skor="80.12" data-risk="10" data-pot="5.62" data-osc="5" data-st="0" data-th="1" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Consumer Durables" data-ex="XU100 XU030 X100S XUSIN XUTUM XU050 XMESY X100C XYLDZ XTM25 XTMTU XUSRD XKURY XSBUR XSD25 X030S X030EA X030C" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">TOASO</h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">80</span>
+  </div>
+  <div class="olcek"><i style="width:80.12240748882991%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="TOASO radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+5.6%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 2.10 (medyan 0.72) · ROE +22% (medyan +1%) · Net marj +3% (medyan +0%) · Borç/Özkaynak 1.07 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +77% → iyi · Bir önceki çeyreğe göre: net kâr +3% → normal · Gelir (yıllık) +47% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: Endeks Üstü Getiri · AL · Endeks Üstü Getiri — Ortalama hedef fiyat 456.71 TL (+65%) — Son 7 günde 7 haber, 90 günde 46 — Son başlık: JPMorgan, Türk tüketim hisselerinde 2027'de seçici ve iki hızlı bir yıl bekliyor /Rapor"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart al" data-durum="al" data-ad="FZLGY" data-sira="7" data-skor="78.13" data-risk="12" data-pot="19.02" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Consumer Durables" data-ex="XTUMY XUTUM XGMYO XUMAL XK100 XKTUM XYLDZ XBANA" data-mv="yok">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">FZLGY</h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">78</span>
+  </div>
+  <div class="olcek"><i style="width:78.12828850133018%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="FZLGY radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">12</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+19.0%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 2.19 (medyan 0.72) · ROE -21% (medyan +1%) · Net marj -17% (medyan +0%) · Borç/Özkaynak 0.29 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -202% → kötü · Bir önceki çeyreğe göre: net kâr +78% → iyi · Gelir (yıllık) +891% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: FZLGY Fuzul Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 127,454,617 TL (Önceki: 272,061,707 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart al" data-durum="al" data-ad="BRSAN" data-sira="8" data-skor="77.94" data-risk="28" data-pot="8.59" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Non-Energy Minerals" data-ex="XU100 X100S XUSIN XUTUM XMANA XU050 XSIST XYUZO X100C XYLDZ XELOT XELOC XELOS" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">BRSAN</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">81</span>
+    <span class="skor">78</span>
   </div>
-  <div class="olcek"><i style="width:80.85646661094943%"></i></div>
+  <div class="olcek"><i style="width:77.94464949004822%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="BRSAN radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-orta">22</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+7.9%</dd></div>
-    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-orta">28</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+8.6%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.97 (medyan 0.72) · ROE +9% (medyan +1%) · Net marj +4% (medyan +0%) · Borç/Özkaynak 0.35 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.95 (medyan 0.72) · ROE +9% (medyan +1%) · Net marj +4% (medyan +0%) · Borç/Özkaynak 0.35 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +126% → iyi · Bir önceki çeyreğe göre: net kâr +39% → iyi · Gelir (yıllık) +38% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · Endeks Üstü Getiri · AL — Ortalama hedef fiyat 901.25 TL (+36%) — Son 7 günde 0 haber, 90 günde 22 — Son başlık: Borusan Boru, ABD'de bulunan bağlı ortaklığı Borusan Berg Pipe'ın $127 milyonluk yeni satış siparişleri aldığını açıkladı-KAP"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · Endeks Üstü Getiri · AL — Ortalama hedef fiyat 901.25 TL (+37%) — Son 7 günde 0 haber, 90 günde 22 — Son başlık: Borusan Boru, ABD'de bulunan bağlı ortaklığı Borusan Berg Pipe'ın $127 milyonluk yeni satış siparişleri aldığını açıkladı-KAP"><i></i>Haber</span>
     <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="KRPLS" data-sira="7" data-skor="79.59" data-risk="0" data-pot="18.25" data-osc="2" data-st="0" data-th="1" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Consumer Non-Durables" data-ex="XTUMY XUSIN XUTUM XKMYA XSIST XKTUM XBANA" data-mv="yok">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">KRPLS</h3>
-      <span class="etiket e-al">AL</span>
-    </div>
-    <span class="skor">80</span>
-  </div>
-  <div class="olcek"><i style="width:79.58542767616497%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="KRPLS radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+18.2%</dd></div>
-    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.68 (medyan 0.72) · ROE +1% (medyan +1%) · Net marj +0% (medyan +0%) · Borç/Özkaynak 0.19 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr -96% → kötü · Gelir (yıllık) +23% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 4 — Son başlık: Koroplast, Aksan Kozmetik ile uluslararası pazarlardaki satış ve dağıtım faaliyetlerinin geliştirilmesine yönelik stratejik bir iş birliği anlaşması imzaladı"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 4 yıl var"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart al" data-durum="al" data-ad="CELHA" data-sira="8" data-skor="75.73" data-risk="0" data-pot="12.69" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Non-Energy Minerals" data-ex="XTUMY XUSIN XUTUM XMANA XKTUM XBANA XSKOC" data-mv="notr">
+<article class="kart al" data-durum="al" data-ad="CELHA" data-sira="9" data-skor="75.62" data-risk="0" data-pot="12.48" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Non-Energy Minerals" data-ex="XTUMY XUSIN XUTUM XMANA XKTUM XBANA XSKOC" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">CELHA</h3>
@@ -496,7 +522,7 @@
     </div>
     <span class="skor">76</span>
   </div>
-  <div class="olcek"><i style="width:75.7319243716965%"></i></div>
+  <div class="olcek"><i style="width:75.6213333629487%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -504,155 +530,77 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+12.7%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+12.5%</dd></div>
     <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 2.72 (medyan 0.72) · ROE -17% (medyan +1%) · Net marj -30% (medyan +0%) · Borç/Özkaynak 0.09 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 2.73 (medyan 0.72) · ROE -17% (medyan +1%) · Net marj -30% (medyan +0%) · Borç/Özkaynak 0.09 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +27% → iyi · Bir önceki çeyreğe göre: net kâr +39% → iyi · Gelir (yıllık) +8% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: CELHA Çelik Halat ve Tel Sanayii konsolide bilanço 2026 9 aylık net zararı 689,539,054 TL (Önceki: 878,525,813 TL net zarar)"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 1 haber, 90 günde 3 — Son başlık: Çelik Halat, uluslararası büyüme stratejisi ve stratejik yatırım fırsatları hakkında çalışma başlatacak"><i></i>Haber</span>
     <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="MHRGY" data-sira="9" data-skor="72.68" data-risk="0" data-pot="5.14" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA XKURY" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="KRPLS" data-sira="10" data-skor="74.64" data-risk="0" data-pot="16.51" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Consumer Non-Durables" data-ex="XTUMY XUSIN XUTUM XKMYA XSIST XKTUM XBANA" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">MHRGY</h3>
+      <h3 class="ad">KRPLS</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">73</span>
+    <span class="skor">75</span>
   </div>
-  <div class="olcek"><i style="width:72.68154811774522%"></i></div>
+  <div class="olcek"><i style="width:74.64153509379537%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MHRGY radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="KRPLS radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+5.1%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+16.5%</dd></div>
+    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.39 (medyan 0.72) · ROE +4% (medyan +1%) · Net marj +31% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -105% → kötü · Bir önceki çeyreğe göre: net kâr +91% → iyi · Gelir (yıllık) +12% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: MHRGY Mhr Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 112,857,452 TL (Önceki: 43,233,969 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.70 (medyan 0.72) · ROE +1% (medyan +1%) · Net marj +0% (medyan +0%) · Borç/Özkaynak 0.19 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr -96% → kötü · Gelir (yıllık) +23% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 4 — Son başlık: Koroplast, Aksan Kozmetik ile uluslararası pazarlardaki satış ve dağıtım faaliyetlerinin geliştirilmesine yönelik stratejik bir iş birliği anlaşması imzaladı"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 4 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="THYAO" data-sira="10" data-skor="71.78" data-risk="10" data-pot="7.75" data-osc="1" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="pozitif" data-sk="Transportation" data-ex="XU100 XU030 X100S XULAS XUTUM XU050 XUHIZ XSIST X100C XYLDZ X10XB XUSRD XSD25 X030S X030EA X030C STOXX:EDE15BP STOXX:EEBCP" data-mv="notr">
+<article class="kart al" data-durum="al" data-ad="POLHO" data-sira="11" data-skor="73.51" data-risk="0" data-pot="21.19" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Process Industries" data-ex="XTUMY XUTUM XHOLD XUMAL XK100 XKTUM XYLDZ XK050 XUSRD XKURY XSKOC XSRDK" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">THYAO</h3>
+      <h3 class="ad">POLHO</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">72</span>
+    <span class="skor">74</span>
   </div>
-  <div class="olcek"><i style="width:71.78418281528971%"></i></div>
+  <div class="olcek"><i style="width:73.50763836442042%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="THYAO radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+7.8%</dd></div>
-    <div><dt>Osilatör</dt><dd>1<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.42 (medyan 0.72) · ROE +13% (medyan +1%) · Net marj +10% (medyan +0%) · Borç/Özkaynak 0.90 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -67% → normal · Bir önceki çeyreğe göre: net kâr -10% → normal · Gelir (yıllık) +41% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · Endeks Üstü Getiri · AL — Ortalama hedef fiyat 436.52 TL (+41%) — Son 7 günde 2 haber, 90 günde 94 — Son başlık: Bilanço analizi - THYAO (A1 Capital)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 13'inde yükselmiş (%54)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart al" data-durum="al" data-ad="BAHKM" data-sira="11" data-skor="71.02" data-risk="6" data-pot="16.83" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Process Industries" data-ex="XTUMY XUSIN XUTUM XKMYA XKTUM XBANA XKOBI" data-mv="yok">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">BAHKM</h3>
-      <span class="etiket e-al">AL</span>
-    </div>
-    <span class="skor">71</span>
-  </div>
-  <div class="olcek"><i style="width:71.01942847684728%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="BAHKM radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+16.8%</dd></div>
-    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 7.46 (medyan 0.72) · ROE -19% (medyan +1%) · Net marj -32% (medyan +0%) · Borç/Özkaynak 0.10 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -177% → kötü · Bir önceki çeyreğe göre: net kâr -22% → normal · Gelir (yıllık) -25% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: BAHKM Bahadır Kimya Sanayi ve Tic. solo bilanço 2026 9 aylık net zararı 44,691,542 TL (Önceki: 56,247,501 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 2 yıl var"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart al" data-durum="al" data-ad="DMSAS" data-sira="12" data-skor="71.01" data-risk="0" data-pot="14.37" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMANA XKTUM XBANA" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">DMSAS</h3>
-      <span class="etiket e-al">AL</span>
-    </div>
-    <span class="skor">71</span>
-  </div>
-  <div class="olcek"><i style="width:71.01328499121361%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="DMSAS radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="POLHO radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+14.4%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+21.2%</dd></div>
     <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.86 (medyan 0.72) · ROE -9% (medyan +1%) · Net marj -4% (medyan +0%) · Borç/Özkaynak 0.60 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -101% → kötü · Bir önceki çeyreğe göre: net kâr -224% → kötü · Gelir (yıllık) +24% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: DMSAS Demisaş Döküm Emaye Mamülleri Sanayi solo bilanço 2026 9 aylık net zararı 6,372,905 TL (Önceki: 121,360,620 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.93 (medyan 0.72) · ROE -13% (medyan +1%) · Net marj -32% (medyan +0%) · Borç/Özkaynak 0.16 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -944% → kötü · Bir önceki çeyreğe göre: net kâr -225% → kötü · Gelir (yıllık) +14% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: POLHO Polisan Holding konsolide bilanço 2026 9 aylık net zararı 1,879,298,772 TL (Önceki: 730,068,026 TL net zarar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 14 yılın 7'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="KNFRT" data-sira="13" data-skor="68.55" data-risk="28" data-pot="29.96" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="pozitif" data-hb="yok" data-sk="Consumer Non-Durables" data-ex="XTUMY XUSIN XUTUM XSIST XKTUM XBANA" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">KNFRT</h3>
-      <span class="etiket e-al">AL</span>
-    </div>
-    <span class="skor">69</span>
-  </div>
-  <div class="olcek"><i style="width:68.5487463454841%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="KNFRT radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-orta">28</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+30.0%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.64 (medyan 0.72) · ROE -10% (medyan +1%) · Net marj -2% (medyan +0%) · Borç/Özkaynak 0.25 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +50% → iyi · Bir önceki çeyreğe göre: net kâr +31% → iyi · Gelir (yıllık) +109% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: KNFRT Konfrut Tarım konsolide bilanço 2026 9 aylık net zararı 118,334,792 TL (Önceki: 406,680,873 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 13'inde yükselmiş (%54)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart al" data-durum="al" data-ad="DZGYO" data-sira="14" data-skor="65.31" data-risk="22" data-pot="12.03" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA" data-mv="notr">
+<article class="kart al" data-durum="al" data-ad="DZGYO" data-sira="12" data-skor="71.77" data-risk="22" data-pot="7.22" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">DZGYO</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">65</span>
+    <span class="skor">72</span>
   </div>
-  <div class="olcek"><i style="width:65.31234051780142%"></i></div>
+  <div class="olcek"><i style="width:71.77459921188918%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -660,8 +608,8 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-orta">22</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+12.0%</dd></div>
-    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+7.2%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
     <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.41 (medyan 0.72) · ROE +2% (medyan +1%) · Net marj +24% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
@@ -670,41 +618,41 @@
     <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="SMART" data-sira="15" data-skor="63.16" data-risk="0" data-pot="15.17" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Technology Services" data-ex="XTUMY XUTUM XUTEK XBLSM XSIST XKTUM XBANA XTKJS" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="MHRGY" data-sira="13" data-skor="71.05" data-risk="8" data-pot="6.13" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA XKURY" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">SMART</h3>
+      <h3 class="ad">MHRGY</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">63</span>
+    <span class="skor">71</span>
   </div>
-  <div class="olcek"><i style="width:63.16080057209738%"></i></div>
+  <div class="olcek"><i style="width:71.05357590233649%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="SMART radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MHRGY radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+15.2%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+6.1%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.19 (medyan 0.72) · ROE -7% (medyan +1%) · Net marj -20% (medyan +0%) · Borç/Özkaynak 0.44 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +57% → iyi · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) -4% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: • SMART Smartiks Yazılım konsolide bilanço 2026 9 aylık net karı 95,941,147 TL (Önceki: 35,081,667 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 7 yıl var"><i></i>Mevsim</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.39 (medyan 0.72) · ROE +4% (medyan +1%) · Net marj +31% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -105% → kötü · Bir önceki çeyreğe göre: net kâr +91% → iyi · Gelir (yıllık) +12% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: MHRGY Mhr Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 112,857,452 TL (Önceki: 43,233,969 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="EGEGY" data-sira="16" data-skor="60.92" data-risk="0" data-pot="15.69" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XHARZ XUMAL XKTUM XBANA" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="EGEGY" data-sira="14" data-skor="65.27" data-risk="0" data-pot="1.32" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XHARZ XUMAL XKTUM XBANA" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">EGEGY</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">61</span>
+    <span class="skor">65</span>
   </div>
-  <div class="olcek"><i style="width:60.92384687971077%"></i></div>
+  <div class="olcek"><i style="width:65.26522585552394%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -712,25 +660,77 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+15.7%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+1.3%</dd></div>
     <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.34 (medyan 0.72) · ROE +61% (medyan +1%) · Net marj +23% (medyan +0%) · Borç/Özkaynak 0.33 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.36 (medyan 0.72) · ROE +61% (medyan +1%) · Net marj +23% (medyan +0%) · Borç/Özkaynak 0.33 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +189% → iyi · Bir önceki çeyreğe göre: net kâr +24% → normal · Gelir (yıllık) +93% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
     <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 3 — Son başlık: EGEGY Egeyapı Avrupa Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net karı 931,610,581 TL (Önceki: 506,033,458 TL net kar)"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 1 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="KRONT" data-sira="17" data-skor="60.46" data-risk="0" data-pot="26.29" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="yok" data-sk="Communications" data-ex="XTUMY XUTUM XUTEK XBLSM XSIST XKTUM XBANA XTKJS" data-mv="notr">
+<article class="kart al" data-durum="al" data-ad="KNFRT" data-sira="15" data-skor="65.14" data-risk="28" data-pot="25.32" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="pozitif" data-hb="yok" data-sk="Consumer Non-Durables" data-ex="XTUMY XUSIN XUTUM XSIST XKTUM XBANA" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">KNFRT</h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">65</span>
+  </div>
+  <div class="olcek"><i style="width:65.14206080794958%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="KNFRT radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-orta">28</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+25.3%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.69 (medyan 0.72) · ROE -10% (medyan +1%) · Net marj -2% (medyan +0%) · Borç/Özkaynak 0.25 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +50% → iyi · Bir önceki çeyreğe göre: net kâr +31% → iyi · Gelir (yıllık) +109% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: KNFRT Konfrut Tarım konsolide bilanço 2026 9 aylık net zararı 118,334,792 TL (Önceki: 406,680,873 TL net zarar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 13'inde yükselmiş (%54)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart al" data-durum="al" data-ad="CCOLA" data-sira="16" data-skor="62.84" data-risk="16" data-pot="7.57" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Consumer Non-Durables" data-ex="XU100 X100S XGIDA XUSIN XUTUM XU050 XSIST XYUZO X100C XYLDZ XTM25 XTMTU XUSRD XKURY XELOT XELOC XELOS STOXX:EDE15BP" data-mv="pozitif">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">CCOLA</h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">63</span>
+  </div>
+  <div class="olcek"><i style="width:62.84048738013414%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="CCOLA radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">16</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+7.6%</dd></div>
+    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 2.07 (medyan 0.72) · ROE +24% (medyan +1%) · Net marj +9% (medyan +0%) · Borç/Özkaynak 0.51 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +8% → normal · Bir önceki çeyreğe göre: net kâr -6% → normal · Gelir (yıllık) +31% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: Endeks Üstü Getiri · AL · AL — Ortalama hedef fiyat 121.85 TL (+55%) — Son 7 günde 1 haber, 90 günde 47 — Son başlık: JPMorgan: CCOLA için hedef fiyat 137 TL, tavsiye Endeks Üstü Getiri"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Aralık ayında son 20 yılın 15'inde yükselmiş (%75)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart al" data-durum="al" data-ad="KRONT" data-sira="17" data-skor="62.41" data-risk="0" data-pot="22.56" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="yok" data-sk="Communications" data-ex="XTUMY XUTUM XUTEK XBLSM XSIST XKTUM XBANA XTKJS" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">KRONT</h3>
       <span class="etiket e-al">AL</span>
     </div>
-    <span class="skor">60</span>
+    <span class="skor">62</span>
   </div>
-  <div class="olcek"><i style="width:60.45648352907383%"></i></div>
+  <div class="olcek"><i style="width:62.412631278620964%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -738,17 +738,43 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+26.3%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+22.6%</dd></div>
     <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 3.25 (medyan 0.72) · ROE +17% (medyan +1%) · Net marj +22% (medyan +0%) · Borç/Özkaynak 0.10 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 3.34 (medyan 0.72) · ROE +17% (medyan +1%) · Net marj +22% (medyan +0%) · Borç/Özkaynak 0.10 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +1% → normal · Bir önceki çeyreğe göre: net kâr +974% → iyi · Gelir (yıllık) +29% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
     <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 6 — Son başlık: Kron Teknoloji Küresel Büyümesini Sürdürüyor: İlk 9 Ayda Yurt Dışı Gelirlerinin Payı %36’ya Ulaştı"><i></i>Haber</span>
     <span class="rozet d-notr" title="Aralık ayında son 15 yılın 8'inde yükselmiş (%53)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart al" data-durum="al" data-ad="KTLEV" data-sira="18" data-skor="60.30" data-risk="8" data-pot="105.39" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XUMAL XKTUM XYLDZ XBANA XTMTU XKTMT STOXX:EDE15BP" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="TATGD" data-sira="18" data-skor="61.94" data-risk="22" data-pot="18.08" data-osc="6" data-st="1" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Consumer Non-Durables" data-ex="XGIDA XTUMY XUSIN XUTUM XBANA XUSRD XKURY XSBUR" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">TATGD<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">62</span>
+  </div>
+  <div class="olcek"><i style="width:61.93723908603183%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="TATGD radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-orta">22</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+18.1%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.40 (medyan 0.72) · ROE +9% (medyan +1%) · Net marj +6% (medyan +0%) · Borç/Özkaynak 0.44 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +88% → iyi · Bir önceki çeyreğe göre: net kâr -58% → normal · Gelir (yıllık) +15% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 3 — Son başlık: Toplantı notları - TATGD (İnfo Yatırım)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart al" data-durum="al" data-ad="KTLEV" data-sira="19" data-skor="60.24" data-risk="0" data-pot="105.32" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XUMAL XKTUM XYLDZ XBANA XTMTU XKTMT STOXX:EDE15BP" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">KTLEV</h3>
@@ -756,59 +782,85 @@
     </div>
     <span class="skor">60</span>
   </div>
-  <div class="olcek"><i style="width:60.29801933748351%"></i></div>
+  <div class="olcek"><i style="width:60.23603679717294%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="KTLEV radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+105.4%</dd></div>
-    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+105.3%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 2.82 (medyan 0.72) · ROE +149% (medyan +1%) · Net marj +61% (medyan +0%) · Borç/Özkaynak 0.01 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 2.54 (medyan 0.72) · ROE +149% (medyan +1%) · Net marj +61% (medyan +0%) · Borç/Özkaynak 0.01 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +1044% → iyi · Bir önceki çeyreğe göre: net kâr +482% → iyi · Gelir (yıllık) +792% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 27 — Son başlık: SPK, Emlak Katılım'ın Katılımevim'de çağrı muafiyeti talebine onay verdi"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 26 — Son başlık: SPK, Emlak Katılım'ın Katılımevim'de çağrı muafiyeti talebine onay verdi"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="ENERY" data-sira="19" data-skor="85.30" data-risk="52" data-pot="0.26" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XU050 XUHIZ XSIST XYUZO XK100 XKTUM X100C XYLDZ XTMTU XK050 XK030 XELOT XKTMT XK030EA XELOC XELOS" data-mv="yok">
+<article class="kart al" data-durum="al" data-ad="DMSAS" data-sira="20" data-skor="60.17" data-risk="0" data-pot="16.08" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMANA XKTUM XBANA" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">DMSAS</h3>
+      <span class="etiket e-al">AL</span>
+    </div>
+    <span class="skor">60</span>
+  </div>
+  <div class="olcek"><i style="width:60.171835621667086%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="DMSAS radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+16.1%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.81 (medyan 0.72) · ROE -9% (medyan +1%) · Net marj -4% (medyan +0%) · Borç/Özkaynak 0.60 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -101% → kötü · Bir önceki çeyreğe göre: net kâr -224% → kötü · Gelir (yıllık) +24% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: DMSAS Demisaş Döküm Emaye Mamülleri Sanayi solo bilanço 2026 9 aylık net zararı 6,372,905 TL (Önceki: 121,360,620 TL net zarar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="ENERY" data-sira="21" data-skor="88.85" data-risk="60" data-pot="0.25" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="pozitif" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XU050 XUHIZ XSIST XYUZO XK100 XKTUM X100C XYLDZ XTMTU XK050 XK030 XELOT XKTMT XK030EA XELOC XELOS" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">ENERY</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">85</span>
+    <span class="skor">89</span>
   </div>
-  <div class="olcek"><i style="width:85.30177618678181%"></i></div>
+  <div class="olcek"><i style="width:88.84863860353235%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ENERY radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-yuksek">52</dd></div>
+    <div><dt>Risk</dt><dd class="r-yuksek">60</dd></div>
     <div><dt>Potansiyel</dt><dd class="arti">+0.3%</dd></div>
     <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 2.06 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +13% (medyan +0%) · Borç/Özkaynak 0.05 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 2.08 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +13% (medyan +0%) · Borç/Özkaynak 0.05 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +21% → normal · Bir önceki çeyreğe göre: net kâr -6% → normal · Gelir (yıllık) +69% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-notr" title="Son analist tavsiyeleri: AL — Ortalama hedef fiyat 20.00 TL (+29%) — Son 7 günde 0 haber, 90 günde 6 — Son başlık: Bilanço analizi -ENERY   (PhillipCapital)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Son analist tavsiyeleri: AL — Ortalama hedef fiyat 20.00 TL (+27%) — Son 7 günde 0 haber, 90 günde 6 — Son başlık: Bilanço analizi -ENERY   (PhillipCapital)"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="HKTM" data-sira="20" data-skor="80.10" data-risk="32" data-pot="3.54" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMESY XKTUM XBANA XKOBI XSKOC" data-mv="yok">
+<article class="kart izle" data-durum="izle" data-ad="HKTM" data-sira="22" data-skor="78.87" data-risk="32" data-pot="4.34" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMESY XKTUM XBANA XKOBI XSKOC" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">HKTM</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">80</span>
+    <span class="skor">79</span>
   </div>
-  <div class="olcek"><i style="width:80.09565626799869%"></i></div>
+  <div class="olcek"><i style="width:78.87149648889603%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -816,8 +868,8 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-orta">32</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+3.5%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+4.3%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
     <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.14 (medyan 0.72) · ROE -25% (medyan +1%) · Net marj -30% (medyan +0%) · Borç/Özkaynak 0.43 (medyan 0.25)"><i></i>Temel</span>
@@ -826,67 +878,15 @@
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 4 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="AKFIS" data-sira="21" data-skor="77.00" data-risk="6" data-pot="20.20" data-osc="1" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Industrial Services" data-ex="XTUMY XUTUM XINSA XHARZ XUHIZ XK100 XKTUM XYLDZ XBANA XSANK" data-mv="yok">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">AKFIS</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">77</span>
-  </div>
-  <div class="olcek"><i style="width:77.00058952640339%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="AKFIS radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+20.2%</dd></div>
-    <div><dt>Osilatör</dt><dd>1<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.54 (medyan 0.72) · ROE +5% (medyan +1%) · Net marj +13% (medyan +0%) · Borç/Özkaynak 0.55 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -220% → kötü · Bir önceki çeyreğe göre: net kâr -174% → kötü · Gelir (yıllık) +47% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 3 — Son başlık: AKFIS Akfen İnşaat Turizm ve Tic. konsolide bilanço 2026 9 aylık net karı 461,808,000 TL (Önceki: 539,660,000 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 1 yıl var"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="ALARK" data-sira="22" data-skor="74.67" data-risk="40" data-pot="7.42" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="pozitif" data-sk="Finance" data-ex="XU100 X100S XUTUM XHOLD XU050 XUMAL XSIST XYUZO X100C XYLDZ XUSRD XKURY XELOT XELOC XELOS" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">ALARK</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">75</span>
-  </div>
-  <div class="olcek"><i style="width:74.66818197353916%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ALARK radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-orta">40</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+7.4%</dd></div>
-    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.47 (medyan 0.72) · ROE +8% (medyan +1%) · Net marj +65% (medyan +0%) · Borç/Özkaynak 0.44 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr +2641% → iyi · Gelir (yıllık) +11% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · AL — Ortalama hedef fiyat 175.94 TL (+69%) — Son 7 günde 0 haber, 90 günde 27 — Son başlık: Basında bugün - 27 Kasım Cuma"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="DMLKT" data-sira="23" data-skor="64.62" data-risk="0" data-pot="3.49" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="yok" data-bl="yok" data-hb="pozitif" data-sk="Finance" data-ex="" data-mv="yok">
+<article class="kart izle" data-durum="izle" data-ad="DMLKT" data-sira="23" data-skor="66.83" data-risk="0" data-pot="3.64" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="yok" data-bl="yok" data-hb="pozitif" data-sk="Finance" data-ex="" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">DMLKT</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">65</span>
+    <span class="skor">67</span>
   </div>
-  <div class="olcek"><i style="width:64.61968844320154%"></i></div>
+  <div class="olcek"><i style="width:66.82532426899989%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -894,233 +894,51 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+3.5%</dd></div>
-    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+3.6%</dd></div>
+    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
     <span class="rozet d-yok" title="Piyasa medyanına göre — PD/DD — (medyan 0.72) · ROE — (medyan +1%) · Net marj — (medyan +0%) · Borç/Özkaynak — (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-yok" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) — → yok — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · AL — Ortalama hedef fiyat 32.42 TL (+372%) — Son 7 günde 1 haber, 90 günde 42 — Son başlık: Emlak Konut TOKİ ile imzalanan protokol kapsamında Başakşehir'deki arsasının %75'ini üç GYO'ya sattı-KAP"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · AL — Ortalama hedef fiyat 32.42 TL (+373%) — Son 7 günde 0 haber, 90 günde 42 — Son başlık: Emlak Konut TOKİ ile imzalanan protokol kapsamında Başakşehir'deki arsasının %75'ini üç GYO'ya sattı-KAP"><i></i>Haber</span>
     <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 1 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="CCOLA" data-sira="24" data-skor="63.44" data-risk="16" data-pot="10.09" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Consumer Non-Durables" data-ex="XU100 X100S XGIDA XUSIN XUTUM XU050 XSIST XYUZO X100C XYLDZ XTM25 XTMTU XUSRD XKURY XELOT XELOC XELOS STOXX:EDE15BP" data-mv="pozitif">
+<article class="kart izle" data-durum="izle" data-ad="SMART" data-sira="24" data-skor="66.18" data-risk="50" data-pot="4.78" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Technology Services" data-ex="XTUMY XUTUM XUTEK XBLSM XSIST XKTUM XBANA XTKJS" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">CCOLA</h3>
+      <h3 class="ad">SMART</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">63</span>
+    <span class="skor">66</span>
   </div>
-  <div class="olcek"><i style="width:63.44451925547925%"></i></div>
+  <div class="olcek"><i style="width:66.17523727813824%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="CCOLA radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="SMART radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">16</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+10.1%</dd></div>
-    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-yuksek">50</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+4.8%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 2.03 (medyan 0.72) · ROE +24% (medyan +1%) · Net marj +9% (medyan +0%) · Borç/Özkaynak 0.51 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +8% → normal · Bir önceki çeyreğe göre: net kâr -6% → normal · Gelir (yıllık) +31% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · Endeks Üstü Getiri — Ortalama hedef fiyat 120.47 TL (+57%) — Son 7 günde 0 haber, 90 günde 46 — Son başlık: Teknik Analiz/Hisse Senedi Önerisi (Hisse) - CCOLA (Yapı Kredi Yatırım)"><i></i>Haber</span>
-    <span class="rozet d-pozitif" title="Aralık ayında son 20 yılın 15'inde yükselmiş (%75)"><i></i>Mevsim</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.30 (medyan 0.72) · ROE -7% (medyan +1%) · Net marj -20% (medyan +0%) · Borç/Özkaynak 0.44 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +57% → iyi · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) -4% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: • SMART Smartiks Yazılım konsolide bilanço 2026 9 aylık net karı 95,941,147 TL (Önceki: 35,081,667 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 7 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="INVES" data-sira="25" data-skor="63.06" data-risk="0" data-pot="18.70" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XHOLD XUMAL XSIST XYLDZ XBANA" data-mv="yok">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">INVES</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">63</span>
-  </div>
-  <div class="olcek"><i style="width:63.0589570043128%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="INVES radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+18.7%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 4.23 (medyan 0.72) · ROE -2% (medyan +1%) · Net marj -4301% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -978% → kötü · Bir önceki çeyreğe göre: net kâr -207% → kötü · Gelir (yıllık) +657% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: Investco Holding bağlı ortaklığı REM Girişim Sermayesi Yatırım Ortaklığı'nın halka arz başvurusu SPK'na yapıldı"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 4 yıl var"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="PKENT" data-sira="26" data-skor="58.61" data-risk="0" data-pot="19.28" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Consumer Services" data-ex="XTUMY XUTUM XTRZM XUHIZ XBANA XSANT" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">PKENT</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">59</span>
-  </div>
-  <div class="olcek"><i style="width:58.60937258928688%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="PKENT radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+19.3%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 46.25 (medyan 0.72) · ROE +15% (medyan +1%) · Net marj +18% (medyan +0%) · Borç/Özkaynak 0.01 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +33% → iyi · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +21% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: PKENT Petrokent Turizm solo bilanço 2026 9 aylık net karı 261,130,484 TL (Önceki: 174,700,720 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 14'inde yükselmiş (%58)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="AKENR" data-sira="27" data-skor="58.29" data-risk="46" data-pot="39.40" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Utilities" data-ex="XELKT XTUMY XUTUM XUHIZ XSIST XBANA XUSRD XKURY" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">AKENR</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">58</span>
-  </div>
-  <div class="olcek"><i style="width:58.290464365991504%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="AKENR radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-yuksek">46</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+39.4%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.34 (medyan 0.72) · ROE -27% (medyan +1%) · Net marj -21% (medyan +0%) · Borç/Özkaynak 1.64 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr -36% → normal · Gelir (yıllık) -48% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: AKENR Akenerji Elektrik Üretim konsolide bilanço 2026 9 aylık net zararı 559,624,000 TL (Önceki: 1,146,786,000 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="IHEVA" data-sira="28" data-skor="57.23" data-risk="8" data-pot="13.95" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="yok" data-hb="yok" data-sk="Consumer Durables" data-ex="XTUMY XUSIN XUTUM XMESY XSIST XKTUM XKURY" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">IHEVA</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">57</span>
-  </div>
-  <div class="olcek"><i style="width:57.227398652643075%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="IHEVA radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+14.0%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.26 (medyan 0.72) · ROE +3% (medyan +1%) · Net marj +2% (medyan +0%) · Borç/Özkaynak 0.11 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-yok" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +22% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: VBTS kapsamında IHEVA.E payları seans başından 23 Aralık seans sonuna kadar emir paketi tedbiri ile işlem görecek"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 10'inde yükselmiş (%42)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="MSGYO" data-sira="29" data-skor="53.85" data-risk="0" data-pot="30.30" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA XTMTU" data-mv="pozitif">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">MSGYO</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">54</span>
-  </div>
-  <div class="olcek"><i style="width:53.84659950627291%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MSGYO radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+30.3%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.35 (medyan 0.72) · ROE -2% (medyan +1%) · Net marj -8% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -168% → kötü · Bir önceki çeyreğe göre: net kâr +68% → iyi · Gelir (yıllık) -3% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: MSGYO Mistral Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 119,836,466 TL (Önceki: 48,642,946 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-pozitif" title="Aralık ayında son 9 yılın 6'inde yükselmiş (%67)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="ARFYE" data-sira="30" data-skor="53.70" data-risk="18" data-pot="54.78" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="pozitif" data-hb="yok" data-sk="Utilities" data-ex="XELKT XTUMY XUTUM XHARZ XUHIZ XBANA XSIZM" data-mv="yok">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">ARFYE</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">54</span>
-  </div>
-  <div class="olcek"><i style="width:53.700718735529406%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ARFYE radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">18</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+54.8%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 1.04 (medyan 0.72) · ROE -4% (medyan +1%) · Net marj -13% (medyan +0%) · Borç/Özkaynak 0.13 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +29% → iyi · Bir önceki çeyreğe göre: net kâr +66% → iyi · Gelir (yıllık) +53% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: ARFYE Arf Bio Yenilenebilir Enerji Üretim solo bilanço 2026 9 aylık net zararı 74,612,903 TL (Önceki: 134,183,260 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="TOASO" data-sira="31" data-skor="52.94" data-risk="8" data-pot="14.20" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="pozitif" data-sk="Consumer Durables" data-ex="XU100 XU030 X100S XUSIN XUTUM XU050 XMESY X100C XYLDZ XTM25 XTMTU XUSRD XKURY XSBUR XSD25 X030S X030EA X030C" data-mv="notr">
-  <div class="kart-ust">
-    <div class="kimlik">
-      <h3 class="ad">TOASO</h3>
-      <span class="etiket e-izle">İZLE</span>
-    </div>
-    <span class="skor">53</span>
-  </div>
-  <div class="olcek"><i style="width:52.93790668717719%"></i></div>
-  <div class="canli-satir" hidden></div>
-  <div class="kart-alt">
-    <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="TOASO radarıma ekle">☆</button>
-  </div>
-  <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+14.2%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
-  </dl>
-  <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.94 (medyan 0.72) · ROE +22% (medyan +1%) · Net marj +3% (medyan +0%) · Borç/Özkaynak 1.07 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +77% → iyi · Bir önceki çeyreğe göre: net kâr +3% → normal · Gelir (yıllık) +47% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · Endeks Üstü Getiri · Endeks Üstü Getiri — Ortalama hedef fiyat 452.57 TL (+77%) — Son 7 günde 0 haber, 90 günde 39 — Son başlık: Tofaş, Fabrika Direktörü Zeki Erdal Şimşek 31 Aralık itibarıyla emekli olacak, yerine 1 Ocak 2027 itibariyle Orçun Sarıca atanacak-KAP"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
-  </div>
-</article>
-<article class="kart izle" data-durum="izle" data-ad="TAVHL" data-sira="32" data-skor="52.81" data-risk="6" data-pot="10.97" data-osc="0" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="pozitif" data-sk="Transportation" data-ex="XU100 XU030 X100S XUTUM XHOLD XU050 XUMAL XSIST X100C XYLDZ XUSRD XKURY XSD25 X030S X030EA X030C STOXX:EDE15BP" data-mv="pozitif">
+<article class="kart izle" data-durum="izle" data-ad="TAVHL" data-sira="25" data-skor="60.71" data-risk="6" data-pot="10.09" data-osc="1" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="pozitif" data-sk="Transportation" data-ex="XU100 XU030 X100S XUTUM XHOLD XU050 XUMAL XSIST X100C XYLDZ XUSRD XKURY XSD25 X030S X030EA X030C STOXX:EDE15BP" data-mv="pozitif">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">TAVHL</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">53</span>
+    <span class="skor">61</span>
   </div>
-  <div class="olcek"><i style="width:52.813841489369274%"></i></div>
+  <div class="olcek"><i style="width:60.71268907706609%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -1128,129 +946,363 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+11.0%</dd></div>
-    <div><dt>Osilatör</dt><dd>0<span class="bolu">/6</span></dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+10.1%</dd></div>
+    <div><dt>Osilatör</dt><dd>1<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.06 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +9% (medyan +0%) · Borç/Özkaynak 1.33 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.07 (medyan 0.72) · ROE +10% (medyan +1%) · Net marj +9% (medyan +0%) · Borç/Özkaynak 1.33 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +53% → iyi · Bir önceki çeyreğe göre: net kâr +158% → iyi · Gelir (yıllık) +21% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: Endeks Üstü Getiri · AL · AL — Ortalama hedef fiyat 434.88 TL (+55%) — Son 7 günde 1 haber, 90 günde 67 — Son başlık: Antalya'da 2026 dışhat yolcu sayısı jeopolitik gelişmeler, artan jet yakıtı fiyatları nedeniyle %4 düştü-TAV Havalimanları/KAP"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: Endeks Üstü Getiri · AL · AL — Ortalama hedef fiyat 434.88 TL (+54%) — Son 7 günde 1 haber, 90 günde 65 — Son başlık: Antalya'da 2026 dışhat yolcu sayısı jeopolitik gelişmeler, artan jet yakıtı fiyatları nedeniyle %4 düştü-TAV Havalimanları/KAP"><i></i>Haber</span>
     <span class="rozet d-pozitif" title="Aralık ayında son 19 yılın 15'inde yükselmiş (%79)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="ANGEN" data-sira="33" data-skor="52.81" data-risk="0" data-pot="46.59" data-osc="5" data-st="1" data-th="0" data-da="0" data-tm="negatif" data-bl="yok" data-hb="yok" data-sk="Health Technology" data-ex="XTUMY XUSIN XUTUM XKMYA XSIST XKTUM XBANA XKOBI" data-mv="yok">
+<article class="kart izle" data-durum="izle" data-ad="ALCAR" data-sira="26" data-skor="59.44" data-risk="0" data-pot="13.12" data-osc="5" data-st="1" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMESY XSIST XBANA" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">ANGEN<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
+      <h3 class="ad">ALCAR<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">53</span>
+    <span class="skor">59</span>
   </div>
-  <div class="olcek"><i style="width:52.807909377604076%"></i></div>
+  <div class="olcek"><i style="width:59.43745980440508%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ANGEN radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ALCAR radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+46.6%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+13.1%</dd></div>
     <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.71 (medyan 0.72) · ROE -9% (medyan +1%) · Net marj -19% (medyan +0%) · Borç/Özkaynak 0.36 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-yok" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +35% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: ANGEN Anatolia Tanı ve Biyoteknoloji Ürünleri Araştırma Geliştirme Sanayi ve Tic. konsolide bilanço 2026 9 aylık net zararı 171,764,457 TL (Önceki: 382,230,712 TL net zarar)"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 5 yıl var"><i></i>Mevsim</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 3.59 (medyan 0.72) · ROE -41% (medyan +1%) · Net marj -11% (medyan +0%) · Borç/Özkaynak 1.13 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -324% → kötü · Bir önceki çeyreğe göre: net kâr -122% → kötü · Gelir (yıllık) -0% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: • Alarko Carrıer, Gebze Fabrikası'ndaki &quot;Carrier&quot; markalı ürünlere ilişkin  üretim faaliyetlerinin sonlandırılmasına karar verdi"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 14'inde yükselmiş (%58)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="IZMDC" data-sira="34" data-skor="52.76" data-risk="0" data-pot="42.32" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="yok" data-hb="yok" data-sk="Non-Energy Minerals" data-ex="XTUMY XUSIN XUTUM XMANA XBANA XSIZM" data-mv="notr">
+<article class="kart izle" data-durum="izle" data-ad="ALARK" data-sira="27" data-skor="59.22" data-risk="40" data-pot="7.52" data-osc="1" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="pozitif" data-sk="Finance" data-ex="XU100 X100S XUTUM XHOLD XU050 XUMAL XSIST XYUZO X100C XYLDZ XUSRD XKURY XELOT XELOC XELOS" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">ALARK</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">59</span>
+  </div>
+  <div class="olcek"><i style="width:59.21891627394942%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="ALARK radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-orta">40</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+7.5%</dd></div>
+    <div><dt>Osilatör</dt><dd>1<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.47 (medyan 0.72) · ROE +8% (medyan +1%) · Net marj +65% (medyan +0%) · Borç/Özkaynak 0.44 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr +2641% → iyi · Gelir (yıllık) +11% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · AL — Ortalama hedef fiyat 175.94 TL (+70%) — Son 7 günde 0 haber, 90 günde 27 — Son başlık: Basında bugün - 27 Kasım Cuma"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="IZMDC" data-sira="28" data-skor="57.81" data-risk="8" data-pot="26.85" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="yok" data-hb="yok" data-sk="Non-Energy Minerals" data-ex="XTUMY XUSIN XUTUM XMANA XBANA XSIZM" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">IZMDC</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">53</span>
+    <span class="skor">58</span>
   </div>
-  <div class="olcek"><i style="width:52.76325214394723%"></i></div>
+  <div class="olcek"><i style="width:57.80831672461608%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
     <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="IZMDC radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+42.3%</dd></div>
-    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+26.8%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.48 (medyan 0.72) · ROE -7% (medyan +1%) · Net marj -2% (medyan +0%) · Borç/Özkaynak 1.42 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.51 (medyan 0.72) · ROE -7% (medyan +1%) · Net marj -2% (medyan +0%) · Borç/Özkaynak 1.42 (medyan 0.25)"><i></i>Temel</span>
     <span class="rozet d-yok" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +41% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
     <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 3 — Son başlık: IZMDC İzmir Demir Çelik Sanayi konsolide bilanço 2026 9 aylık net zararı 2,247,271,109 TL (Önceki: 953,316,025 TL net zarar)"><i></i>Haber</span>
     <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="RTALB" data-sira="35" data-skor="52.38" data-risk="0" data-pot="40.89" data-osc="5" data-st="1" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Health Technology" data-ex="XTUMY XUSIN XUTUM XKMYA XBANA XKOBI XSKOC" data-mv="negatif">
+<article class="kart izle" data-durum="izle" data-ad="AKENR" data-sira="29" data-skor="57.28" data-risk="40" data-pot="39.29" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Utilities" data-ex="XELKT XTUMY XUTUM XUHIZ XSIST XBANA XUSRD XKURY" data-mv="notr">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">RTALB<i class="nokta" title="Supertrend bugün AL verdi"></i></h3>
+      <h3 class="ad">AKENR</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">57</span>
+  </div>
+  <div class="olcek"><i style="width:57.28466672154642%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="AKENR radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-orta">40</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+39.3%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.32 (medyan 0.72) · ROE -27% (medyan +1%) · Net marj -21% (medyan +0%) · Borç/Özkaynak 1.64 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr -36% → normal · Gelir (yıllık) -48% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 1 haber, 90 günde 2 — Son başlık: VBTS kapsamında AKFIS.E, AKENR.E ve DMRGD.E payları seans başından Ocak seans sonuna kadar açığa satışa ve kredili işlemlere konu edilemeyecek"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="BLUME" data-sira="30" data-skor="56.75" data-risk="10" data-pot="21.93" data-osc="5" data-st="0" data-th="1" data-da="0" data-tm="negatif" data-bl="notr" data-hb="yok" data-sk="Consumer Services" data-ex="XTUMY XUSIN XUTUM XMANA XK100 XKTUM XBANA XKOBI" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">BLUME</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">57</span>
+  </div>
+  <div class="olcek"><i style="width:56.750587263893614%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="BLUME radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+21.9%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 8.81 (medyan 0.72) · ROE -17% (medyan +1%) · Net marj -23% (medyan +0%) · Borç/Özkaynak 0.09 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -88% → kötü · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +131% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: Blume Metal, Tera Fon'da bulunan hisse senetlerini TMSF'den aldı"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 15'inde yükselmiş (%63)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="EPLAS" data-sira="31" data-skor="55.89" data-risk="10" data-pot="17.02" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="pozitif" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XKMYA XBANA XSIZM" data-mv="pozitif">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">EPLAS</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">56</span>
+  </div>
+  <div class="olcek"><i style="width:55.88783444991536%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="EPLAS radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+17.0%</dd></div>
+    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.25 (medyan 0.72) · ROE -2% (medyan +1%) · Net marj -3% (medyan +0%) · Borç/Özkaynak 0.06 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +558% → iyi · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +45% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: EPLAS Egeplast Ege Plastik Tic. ve Sanayi konsolide bilanço 2026 9 aylık net karı 2,276,672 TL (Önceki: 183,492,605 TL net zarar)"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Aralık ayında son 25 yılın 17'inde yükselmiş (%68)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="PGSUS" data-sira="32" data-skor="54.94" data-risk="10" data-pot="10.58" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="pozitif" data-hb="pozitif" data-sk="Transportation" data-ex="XU100 XU030 X100S XULAS XUTUM XU050 XUHIZ XSIST X100C XYLDZ X10XB XUSRD XKURY XSD25 X030S X030EA X030C" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">PGSUS</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">55</span>
+  </div>
+  <div class="olcek"><i style="width:54.93628986708687%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="PGSUS radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+10.6%</dd></div>
+    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.57 (medyan 0.72) · ROE -1% (medyan +1%) · Net marj -0% (medyan +0%) · Borç/Özkaynak 2.15 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-pozitif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +4% → normal · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +38% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-pozitif" title="Son analist tavsiyeleri: AL · AL · AL — Ortalama hedef fiyat 235.81 TL (+58%) — Son 7 günde 0 haber, 90 günde 68 — Son başlık: Bektör raporu - Havacılık bülten (Kuveyt Türk Yatırım)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 13 yılın 6'inde yükselmiş (%46)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="RUZYE" data-sira="33" data-skor="54.82" data-risk="8" data-pot="83.96" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Process Industries" data-ex="XTUMY XUSIN XUTUM XMADN XBANA XKOBI XSTKR" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">RUZYE</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">55</span>
+  </div>
+  <div class="olcek"><i style="width:54.82131808857882%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="RUZYE radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">8</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+84.0%</dd></div>
+    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.70 (medyan 0.72) · ROE -8% (medyan +1%) · Net marj -46% (medyan +0%) · Borç/Özkaynak 0.21 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -120% → kötü · Bir önceki çeyreğe göre: net kâr +85% → iyi · Gelir (yıllık) -54% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: RUZYE Ruzy Madencilik ve Enerji Yatırımları Sanayi ve Tic. konsolide bilanço 2026 9 aylık net zararı 177,150,891 TL (Önceki: 44,571,344 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="MACKO" data-sira="34" data-skor="53.98" data-risk="6" data-pot="43.43" data-osc="6" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="notr" data-hb="yok" data-sk="Commercial Services" data-ex="XTUMY XUTUM XUHIZ XSIST XBANA XTMTU" data-mv="yok">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">MACKO</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">54</span>
+  </div>
+  <div class="olcek"><i style="width:53.9786464408378%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MACKO radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+43.4%</dd></div>
+    <div><dt>Osilatör</dt><dd>6<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 4.39 (medyan 0.72) · ROE +50% (medyan +1%) · Net marj +25% (medyan +0%) · Borç/Özkaynak 0.09 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -5% → normal · Bir önceki çeyreğe göre: net kâr +50% → iyi · Gelir (yıllık) +15% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 4 — Son başlık: Bilanço analizi - MACKO (PhillipCapital)"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 3 yıl var"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="MSGYO" data-sira="35" data-skor="52.22" data-risk="6" data-pot="29.15" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Finance" data-ex="XTUMY XUTUM XGMYO XUMAL XBANA XTMTU" data-mv="pozitif">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">MSGYO</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
     <span class="skor">52</span>
   </div>
-  <div class="olcek"><i style="width:52.37577318937518%"></i></div>
+  <div class="olcek"><i style="width:52.21632890927914%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="RTALB radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MSGYO radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+40.9%</dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+29.1%</dd></div>
     <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.35 (medyan 0.72) · ROE -10% (medyan +1%) · Net marj -81% (medyan +0%) · Borç/Özkaynak 0.01 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -470% → kötü · Bir önceki çeyreğe göre: net kâr +18% → normal · Gelir (yıllık) +65% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: RTALB Rta Laboratuvarları Biyolojik Ürünler İlaç ve Makine Sanayi Tic. solo bilanço 2026 9 aylık net zararı 800,112,097 TL (Önceki: 516,625,281 TL net kar)"><i></i>Haber</span>
-    <span class="rozet d-negatif" title="Aralık ayında son 12 yılın 4'inde yükselmiş (%33)"><i></i>Mevsim</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.34 (medyan 0.72) · ROE -2% (medyan +1%) · Net marj -8% (medyan +0%) · Borç/Özkaynak 0.00 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -168% → kötü · Bir önceki çeyreğe göre: net kâr +68% → iyi · Gelir (yıllık) -3% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: MSGYO Mistral Gayrimenkul Yatırım Ortaklığı solo bilanço 2026 9 aylık net zararı 119,836,466 TL (Önceki: 48,642,946 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-pozitif" title="Aralık ayında son 9 yılın 6'inde yükselmiş (%67)"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="EUKYO" data-sira="36" data-skor="50.93" data-risk="14" data-pot="74.16" data-osc="5" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="yok" data-sk="Finance" data-ex="XYORT" data-mv="notr">
+<article class="kart izle" data-durum="izle" data-ad="AKFIS" data-sira="36" data-skor="51.13" data-risk="6" data-pot="24.26" data-osc="0" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Industrial Services" data-ex="XTUMY XUTUM XINSA XHARZ XUHIZ XK100 XKTUM XYLDZ XBANA XSANK" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
-      <h3 class="ad">EUKYO</h3>
+      <h3 class="ad">AKFIS</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
     <span class="skor">51</span>
   </div>
-  <div class="olcek"><i style="width:50.925541981120006%"></i></div>
+  <div class="olcek"><i style="width:51.130325913100165%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
-    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="EUKYO radarıma ekle">☆</button>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="AKFIS radarıma ekle">☆</button>
   </div>
   <dl class="metrik">
-    <div><dt>Risk</dt><dd class="r-dusuk">14</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+74.2%</dd></div>
-    <div><dt>Osilatör</dt><dd>5<span class="bolu">/6</span></dd></div>
+    <div><dt>Risk</dt><dd class="r-dusuk">6</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+24.3%</dd></div>
+    <div><dt>Osilatör</dt><dd>0<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 6.71 (medyan 0.72) · ROE -30% (medyan +1%) · Net marj -132% (medyan +0%) · Borç/Özkaynak 0.17 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -172% → kötü · Bir önceki çeyreğe göre: net kâr -72% → normal · Gelir (yıllık) -84% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: SPK tarafından verilen idari para cezaları"><i></i>Haber</span>
-    <span class="rozet d-notr" title="Aralık ayında son 15 yılın 8'inde yükselmiş (%53)"><i></i>Mevsim</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 1.49 (medyan 0.72) · ROE +5% (medyan +1%) · Net marj +13% (medyan +0%) · Borç/Özkaynak 0.55 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -220% → kötü · Bir önceki çeyreğe göre: net kâr -174% → kötü · Gelir (yıllık) +47% → iyi — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 1 haber, 90 günde 4 — Son başlık: VBTS kapsamında AKFIS.E, AKENR.E ve DMRGD.E payları seans başından Ocak seans sonuna kadar açığa satışa ve kredili işlemlere konu edilemeyecek"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 1 yıl var"><i></i>Mevsim</span>
   </div>
 </article>
-<article class="kart izle" data-durum="izle" data-ad="ENTRA" data-sira="37" data-skor="50.81" data-risk="10" data-pot="11.89" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XUHIZ XYUZO X100C XYLDZ XSANK" data-mv="yok">
+<article class="kart izle" data-durum="izle" data-ad="SANFM" data-sira="37" data-skor="50.71" data-risk="22" data-pot="36.38" data-osc="3" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Process Industries" data-ex="XTUMY XUSIN XUTUM XKMYA XBANA XSTKR" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">SANFM</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">51</span>
+  </div>
+  <div class="olcek"><i style="width:50.71382871304336%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="SANFM radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-orta">22</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+36.4%</dd></div>
+    <div><dt>Osilatör</dt><dd>3<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 2.83 (medyan 0.72) · ROE +3% (medyan +1%) · Net marj +1% (medyan +0%) · Borç/Özkaynak 1.06 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -26% → normal · Bir önceki çeyreğe göre: net kâr +316% → iyi · Gelir (yıllık) +37% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: SANFM Sanifoam Endüstri ve Tüketim Ürünleri Sanayi Tic. konsolide bilanço 2026 9 aylık net karı 29,526,367 TL (Önceki: 27,068,060 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 14 yılın 8'inde yükselmiş (%57)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="IHEVA" data-sira="38" data-skor="50.63" data-risk="0" data-pot="13.94" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="pozitif" data-bl="yok" data-hb="yok" data-sk="Consumer Durables" data-ex="XTUMY XUSIN XUTUM XMESY XSIST XKTUM XKURY" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">IHEVA</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">51</span>
+  </div>
+  <div class="olcek"><i style="width:50.626660068416115%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="IHEVA radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+13.9%</dd></div>
+    <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-pozitif" title="Piyasa medyanına göre — PD/DD 0.25 (medyan 0.72) · ROE +3% (medyan +1%) · Net marj +2% (medyan +0%) · Borç/Özkaynak 0.11 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-yok" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr — → yok · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) +22% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 2 — Son başlık: VBTS kapsamında IHEVA.E payları seans başından 23 Aralık seans sonuna kadar emir paketi tedbiri ile işlem görecek"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 10'inde yükselmiş (%42)"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="ENTRA" data-sira="39" data-skor="50.35" data-risk="10" data-pot="12.14" data-osc="4" data-st="0" data-th="0" data-da="0" data-tm="negatif" data-bl="negatif" data-hb="notr" data-sk="Utilities" data-ex="XU100 XELKT X100S XUTUM XUHIZ XYUZO X100C XYLDZ XSANK" data-mv="yok">
   <div class="kart-ust">
     <div class="kimlik">
       <h3 class="ad">ENTRA</h3>
       <span class="etiket e-izle">İZLE</span>
     </div>
-    <span class="skor">51</span>
+    <span class="skor">50</span>
   </div>
-  <div class="olcek"><i style="width:50.81053183805149%"></i></div>
+  <div class="olcek"><i style="width:50.347010096985095%"></i></div>
   <div class="canli-satir" hidden></div>
   <div class="kart-alt">
     <span class="radar-bilgi"></span>
@@ -1258,20 +1310,46 @@
   </div>
   <dl class="metrik">
     <div><dt>Risk</dt><dd class="r-dusuk">10</dd></div>
-    <div><dt>Potansiyel</dt><dd class="arti">+11.9%</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+12.1%</dd></div>
+    <div><dt>Osilatör</dt><dd>4<span class="bolu">/6</span></dd></div>
+  </dl>
+  <div class="analiz">
+    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.41 (medyan 0.72) · ROE -3% (medyan +1%) · Net marj -36% (medyan +0%) · Borç/Özkaynak 0.27 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -76% → normal · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) -43% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-notr" title="Son analist tavsiyeleri: NÖTR — Ortalama hedef fiyat 7.00 TL (+55%) — Son 7 günde 0 haber, 90 günde 6 — Son başlık: IC Enterra CEO’su Aşık: Enerji yatırımlarında artık yalnızca kurulu güç değil, yaratılan değer belirleyici olacak"><i></i>Haber</span>
+    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 2 yıl var"><i></i>Mevsim</span>
+  </div>
+</article>
+<article class="kart izle" data-durum="izle" data-ad="MAKTK" data-sira="40" data-skor="50.13" data-risk="0" data-pot="64.08" data-osc="2" data-st="0" data-th="0" data-da="0" data-tm="notr" data-bl="notr" data-hb="yok" data-sk="Producer Manufacturing" data-ex="XTUMY XUSIN XUTUM XMESY XBANA XSKOC" data-mv="notr">
+  <div class="kart-ust">
+    <div class="kimlik">
+      <h3 class="ad">MAKTK</h3>
+      <span class="etiket e-izle">İZLE</span>
+    </div>
+    <span class="skor">50</span>
+  </div>
+  <div class="olcek"><i style="width:50.13440731306078%"></i></div>
+  <div class="canli-satir" hidden></div>
+  <div class="kart-alt">
+    <span class="radar-bilgi"></span>
+    <button class="radarBtn" type="button" title="Radarıma ekle" aria-label="MAKTK radarıma ekle">☆</button>
+  </div>
+  <dl class="metrik">
+    <div><dt>Risk</dt><dd class="r-dusuk">0</dd></div>
+    <div><dt>Potansiyel</dt><dd class="arti">+64.1%</dd></div>
     <div><dt>Osilatör</dt><dd>2<span class="bolu">/6</span></dd></div>
   </dl>
   <div class="analiz">
-    <span class="rozet d-negatif" title="Piyasa medyanına göre — PD/DD 0.42 (medyan 0.72) · ROE -3% (medyan +1%) · Net marj -36% (medyan +0%) · Borç/Özkaynak 0.27 (medyan 0.25)"><i></i>Temel</span>
-    <span class="rozet d-negatif" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr -76% → normal · Bir önceki çeyreğe göre: net kâr — → yok · Gelir (yıllık) -43% → kötü — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
-    <span class="rozet d-notr" title="Son analist tavsiyeleri: NÖTR — Ortalama hedef fiyat 7.00 TL (+54%) — Son 7 günde 0 haber, 90 günde 6 — Son başlık: IC Enterra CEO’su Aşık: Enerji yatırımlarında artık yalnızca kurulu güç değil, yaratılan değer belirleyici olacak"><i></i>Haber</span>
-    <span class="rozet d-yok" title="Aralık için yeterli geçmiş yok (en az 8 yıl gerekiyor) — elde 2 yıl var"><i></i>Mevsim</span>
+    <span class="rozet d-notr" title="Piyasa medyanına göre — PD/DD 0.52 (medyan 0.72) · ROE -6% (medyan +1%) · Net marj -11% (medyan +0%) · Borç/Özkaynak 0.09 (medyan 0.25)"><i></i>Temel</span>
+    <span class="rozet d-notr" title="Son çeyrek — Geçen yılın aynı çeyreğine göre: net kâr +8% → normal · Bir önceki çeyreğe göre: net kâr -18% → normal · Gelir (yıllık) +17% → normal — iyi/normal/kötü ayrımı piyasanın alt ve üst üçte birlik dilimine göre"><i></i>Bilanço</span>
+    <span class="rozet d-yok" title="Analist tavsiyesi bulunamadı — nokta bu yüzden renksiz — Son 7 günde 0 haber, 90 günde 1 — Son başlık: MAKTK Makina Takım Endüstrisi konsolide bilanço 2026 9 aylık net karı 28,554,075 TL (Önceki: 165,881,106 TL net kar)"><i></i>Haber</span>
+    <span class="rozet d-notr" title="Aralık ayında son 24 yılın 12'inde yükselmiş (%50)"><i></i>Mevsim</span>
   </div>
 </article>
 </main>
 
 <footer>
-  Bugün Supertrend al verip listeye giremeyen: <b>SARAE (yeterli geçmiş verisi yok)</b><br>
+  
   Bu sayfa her iş günü 18:45'te kendiliğinden yenilenir.<br>
   Teknik tarama sonucudur, yatırım tavsiyesi değildir.
 </footer>
@@ -1297,7 +1375,7 @@
 /* Tarayici eski kopyayi onbellekte tutabiliyor. Sayfa acilinca sunucudaki
    surum damgasini onbelleksiz okur; farkliysa kendini bir kez yeniler. */
 (function(){
-  var SURUM = '1796831195420';
+  var SURUM = '1796917574613';
   try {
     fetch('surum.txt?_=' + Date.now(), { cache: 'no-store' })
       .then(function(y){ return y.ok ? y.text() : null; })
@@ -1319,7 +1397,7 @@
    son kapanisindan eskiyse ustte uyari cikar. (Resmi tatillerde de cikabilir,
    o yuzden "olmayabilir" diyoruz.) */
 (function(){
-  var VERI_GUNU = '09.12.2026';                 // GG.AA.YYYY
+  var VERI_GUNU = '10.12.2026';                 // GG.AA.YYYY
   var p = VERI_GUNU.split('.');
   if (p.length !== 3) return;
   var veri = new Date(+p[2], +p[1] - 1, +p[0]);
