@@ -1,0 +1,25 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 5 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  EFOR      13.00    +4.00         9.80          345.228.598   11.12.2026
+  DSTKF    122.60    +7.45        73.06           97.517.143   11.12.2026
+  BANVT    116.00    +9.95        92.08           47.054.240   11.12.2026
+  OSTIM      1.00    +4.17         0.83           14.603.258   11.12.2026
+  QNBFK     34.20    +6.88        29.89            1.237.527   11.12.2026
+
+=== SAT SINYALI: 7 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  ENKAI     74.75    -4.66        82.94        1.015.530.402   11.12.2026
+  CWENE     16.92    -1.05        19.97          266.659.657   11.12.2026
+  TKNKA     31.52    -3.96        42.16           69.996.369   11.12.2026
+  DUNYH     12.42    -6.62        18.14           65.797.273   11.12.2026
+  ZRGYO     16.77    -6.16        18.97           15.228.703   11.12.2026
+  MERCN      2.84    -1.73         3.27           11.345.096   11.12.2026
+  RODRG     10.20    -2.02        12.17              227.807   11.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:EFOR,BIST:DSTKF,BIST:BANVT,BIST:OSTIM,BIST:QNBFK
+
+CSV yazildi: sonuclar\supertrend_2026-12-11.csv  (Excel ile acilabilir)
