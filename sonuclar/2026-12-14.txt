@@ -1,0 +1,20 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 7 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  DMRGD      7.80    +5.26         5.99          959.102.344   14.12.2026
+  HEDEF      6.29    +9.97         4.15          740.730.000   14.12.2026
+  HDFGS      1.41    +6.02         1.01          310.227.966   14.12.2026
+  MANAS      5.20    +9.94         3.33           79.215.261   14.12.2026
+  INVES    761.00    +8.10       625.23           26.011.741   14.12.2026
+  FLAP       2.59    +7.47         1.98           24.309.287   14.12.2026
+  GOZDE     14.96    +5.06        13.02           12.141.775   14.12.2026
+
+=== SAT SINYALI: 0 hisse ===
+  (yok)
+
+TradingView listesine yapistirmak icin:
+  BIST:DMRGD,BIST:HEDEF,BIST:HDFGS,BIST:MANAS,BIST:INVES,BIST:FLAP,BIST:GOZDE
+
+CSV yazildi: sonuclar\supertrend_2026-12-14.csv  (Excel ile acilabilir)

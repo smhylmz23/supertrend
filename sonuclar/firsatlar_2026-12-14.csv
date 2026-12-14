@@ -1,0 +1,47 @@
+﻿sira;hisse;karar;skor;risk;potansiyel_%;osilator;temel;bilanco;haber;analist_hedef;haber_7gun
+1;THYAO;GÜÇLÜ AL;96;düşük (16);2,1;6/6;pozitif;notr;pozitif;447,12;7
+2;POLHO;GÜÇLÜ AL;93;düşük (10);7,1;5/6;negatif;negatif;yok;;0
+3;DOCO;GÜÇLÜ AL;91;düşük (10);3,3;5/6;notr;pozitif;yok;;0
+4;INVES;GÜÇLÜ AL;86;düşük (10);4,5;6/6;negatif;notr;yok;;0
+5;ETILR;GÜÇLÜ AL;84;düşük (0);20,1;5/6;negatif;notr;yok;;1
+6;DZGYO;GÜÇLÜ AL;83;orta (22);1,0;6/6;pozitif;notr;yok;;0
+7;RNPOL;GÜÇLÜ AL;82;düşük (18);9,3;4/6;notr;negatif;yok;;0
+8;OZYSR;GÜÇLÜ AL;82;düşük (18);2,8;4/6;negatif;notr;yok;;1
+9;IHEVA;GÜÇLÜ AL;81;düşük (10);0,0;6/6;pozitif;yok;yok;;0
+10;CCOLA;AL;88;düşük (16);4,6;3/6;notr;pozitif;pozitif;124,20;1
+11;AHGAZ;AL;87;düşük (10);2,6;5/6;pozitif;notr;yok;;0
+12;CELHA;AL;86;düşük (0);11,9;4/6;negatif;notr;yok;;2
+13;PGSUS;AL;84;düşük (20);3,8;6/6;negatif;pozitif;pozitif;235,81;8
+14;EGEGY;AL;79;düşük (10);1,6;6/6;notr;pozitif;yok;;1
+15;HKTM;AL;79;orta (22);3,7;3/6;negatif;notr;yok;;0
+16;ALCAR;AL;77;düşük (18);2,4;6/6;negatif;negatif;yok;;0
+17;FZLGY;AL;77;düşük (12);21,3;5/6;negatif;notr;yok;;1
+18;TOASO;AL;76;düşük (0);8,3;4/6;notr;pozitif;pozitif;456,71;7
+19;BRSAN;AL;75;orta (36);7,0;4/6;notr;pozitif;pozitif;901,25;0
+20;MHRGY;AL;75;düşük (8);3,7;4/6;pozitif;notr;yok;;0
+21;BANVT;AL;69;düşük (18);14,4;6/6;negatif;notr;yok;;0
+22;BUCIM;AL;68;düşük (10);13,7;6/6;negatif;pozitif;yok;;0
+23;KRPLS;AL;68;düşük (0);21,5;0/6;negatif;negatif;yok;;0
+24;FLAP;AL;68;düşük (0);18,5;5/6;negatif;notr;yok;;0
+25;TAVHL;AL;63;düşük (0);8,7;2/6;notr;notr;pozitif;434,88;2
+26;RUZYE;AL;62;düşük (8);18,3;6/6;negatif;notr;yok;;0
+27;TATGD;AL;62;orta (22);16,2;6/6;pozitif;notr;yok;;0
+28;KNFRT;AL;61;düşük (10);30,4;5/6;negatif;pozitif;yok;;1
+29;KRONT;AL;60;düşük (0);26,4;5/6;pozitif;pozitif;yok;;0
+30;ENERY;İZLE;89;yüksek (60);0,2;5/6;pozitif;pozitif;yok;;0
+31;DMLKT;İZLE;85;düşük (0);3,5;3/6;yok;yok;pozitif;32,42;1
+32;DMRGD;İZLE;60;düşük (10);36,5;5/6;pozitif;notr;yok;;1
+33;KTLEV;İZLE;60;düşük (18);37,6;5/6;pozitif;pozitif;yok;;0
+34;ENTRA;İZLE;60;düşük (0);12,1;3/6;negatif;negatif;notr;7,00;0
+35;SMART;İZLE;59;yüksek (46);21,0;5/6;negatif;notr;yok;;1
+36;SANFM;İZLE;56;düşük (10);19,6;4/6;notr;notr;yok;;0
+37;HDFGS;İZLE;56;düşük (0);36,2;5/6;pozitif;negatif;yok;;0
+38;ALARK;İZLE;56;yüksek (46);8,9;0/6;pozitif;notr;pozitif;175,94;1
+39;ONCSM;İZLE;54;düşük (0);13,5;4/6;notr;pozitif;yok;;0
+40;AKYHO;İZLE;54;düşük (0);17,5;5/6;notr;notr;yok;;0
+41;HUNER;İZLE;53;düşük (8);25,8;3/6;negatif;negatif;yok;;1
+42;IMASM;İZLE;52;düşük (10);25,9;5/6;notr;notr;yok;;0
+43;SAYAS;İZLE;52;düşük (0);22,9;3/6;pozitif;notr;yok;;0
+44;EFOR;İZLE;51;düşük (0);49,1;4/6;notr;notr;yok;;0
+45;ARFYE;İZLE;51;düşük (10);34,7;4/6;negatif;pozitif;yok;;0
+46;OSTIM;İZLE;50;düşük (10);51,6;4/6;notr;notr;yok;;0
