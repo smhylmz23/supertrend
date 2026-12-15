@@ -1,20 +1,34 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 7 hisse ===
+=== AL SINYALI: 13 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  DMRGD      7.80    +5.26         5.99          959.102.344   14.12.2026
-  HEDEF      6.29    +9.97         4.15          740.730.000   14.12.2026
-  HDFGS      1.41    +6.02         1.01          310.227.966   14.12.2026
-  MANAS      5.20    +9.94         3.33           79.215.261   14.12.2026
-  INVES    761.00    +8.10       625.23           26.011.741   14.12.2026
-  FLAP       2.59    +7.47         1.98           24.309.287   14.12.2026
-  GOZDE     14.96    +5.06        13.02           12.141.775   14.12.2026
+  HRKET      7.97    +2.05         6.27          171.151.590   15.12.2026
+  IZENR      3.77    +5.90         3.12          106.008.630   15.12.2026
+  TEHOL      2.58    +9.79         1.77           58.806.237   15.12.2026
+  LILAK     19.11    +2.80        16.71           45.316.785   15.12.2026
+  DOHOL     16.65    +9.97        14.81           39.556.704   15.12.2026
+  MERKO      0.93    +5.68         0.77           38.805.213   15.12.2026
+  ARTMS     27.70    +6.62        22.48           19.112.197   15.12.2026
+  TURGG     24.92    +6.59        19.05           14.096.870   15.12.2026
+  PLTUR     14.59    +9.95        12.93            9.767.071   15.12.2026
+  KUVVA     63.70    +6.34        46.08            6.988.846   15.12.2026
+  KONTR      1.99    +4.74         1.70            6.273.089   15.12.2026
+  CMENT    229.80    +1.32       223.64            1.117.517   15.12.2026
+  EMNIS    133.80    +4.78       114.60              742.858   15.12.2026
 
-=== SAT SINYALI: 0 hisse ===
-  (yok)
+=== SAT SINYALI: 8 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  AKFIS     13.93    -4.85        17.02          120.826.076   15.12.2026
+  QUAGR      1.46    -4.58         1.85           69.655.699   15.12.2026
+  FONET      3.48    -4.40         4.11           59.636.837   15.12.2026
+  FRIGO      1.95    -6.70         2.39           48.406.445   15.12.2026
+  ZGYO      12.05    -4.67        15.19           24.686.401   15.12.2026
+  DMSAS      5.60    -3.45         6.77           16.421.037   15.12.2026
+  DOKTA     13.15    -1.65        15.09            1.769.793   15.12.2026
+  BRKO       5.73    -1.38         6.68              680.323   15.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:DMRGD,BIST:HEDEF,BIST:HDFGS,BIST:MANAS,BIST:INVES,BIST:FLAP,BIST:GOZDE
+  BIST:HRKET,BIST:IZENR,BIST:TEHOL,BIST:LILAK,BIST:DOHOL,BIST:MERKO,BIST:ARTMS,BIST:TURGG,BIST:PLTUR,BIST:KUVVA,BIST:KONTR,BIST:CMENT,BIST:EMNIS
 
-CSV yazildi: sonuclar\supertrend_2026-12-14.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-15.csv  (Excel ile acilabilir)
