@@ -1,0 +1,26 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 4 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  ALTNY     11.31    +9.06         9.30          503.735.140   16.12.2026
+  BALSU      6.61    +8.54         5.27          266.267.272   16.12.2026
+  DGNMO      6.24    +9.86         4.74           40.625.183   16.12.2026
+  HATSN     24.24    +9.98        19.82           10.847.812   16.12.2026
+
+=== SAT SINYALI: 9 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  FZLGY      6.65    -9.89         9.45          345.945.103   16.12.2026
+  TCKRC    101.00    -6.22       122.53          253.541.916   16.12.2026
+  YEOTK     21.94    -4.86        26.27          180.756.047   16.12.2026
+  SVGYO      2.69    -3.93         3.54           26.057.457   16.12.2026
+  ALBTN     18.32    -3.02        21.34           24.456.137   16.12.2026
+  EKSUN      3.45    -4.43         4.05            4.821.254   16.12.2026
+  BORSK      4.34    -2.47         4.85            3.332.230   16.12.2026
+  OYLUM      5.63    -4.90         6.68            2.421.221   16.12.2026
+  KSTUR   1255.00    -2.79      1385.26              259.785   16.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:ALTNY,BIST:BALSU,BIST:DGNMO,BIST:HATSN
+
+CSV yazildi: sonuclar\supertrend_2026-12-16.csv  (Excel ile acilabilir)
