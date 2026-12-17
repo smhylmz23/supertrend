@@ -1,0 +1,17 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 1 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  TTRAK    342.25    +2.62       297.08           70.131.132   17.12.2026
+
+=== SAT SINYALI: 3 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  SAYAS     36.26    -2.58        43.52           33.703.561   17.12.2026
+  IHGZT      0.76    -1.30         0.88            8.430.973   17.12.2026
+  BFREN     88.80    -0.34        99.03            8.172.708   17.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:TTRAK
+
+CSV yazildi: sonuclar\supertrend_2026-12-17.csv  (Excel ile acilabilir)

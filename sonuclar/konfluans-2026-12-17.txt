@@ -1,0 +1,79 @@
+
+BIST KONFLUANS TARAYICI  —  TradingView gostergelerinizin birebir karsiligi
+
+=== TUM HISSELER : 595 hisse ===
+
+  HISSE   DURUM     SKOR  TRD  MOM  HCM  RISK UYM  ADX   RSI  KAPANIS   DEG%   OSILATOR
+  BRSAN  AL          90   28   30   32     6   0   12    61    697.00    +2.6   5/6
+  THYAO  GUCLU AL    90   33   30   27    16   0   24    62    331.00    +1.0   5/6
+  ENERY  izle        89   33   27   29    60   3   25    77     16.26    +0.7   6/6
+  ETILR  GUCLU AL    89   28   30   31     0   0   32    64      7.03    +5.2   6/6
+  DMLKT  GUCLU AL    87   33   30   25     0   0   24    66      6.99    +1.0   6/6
+  DOCO   GUCLU AL    87   34   26   27    10   0   28    60  13162.50    +2.4   3/6
+  PGSUS  GUCLU AL    87   25   30   32    20   1   29    68    165.60    +2.1   5/6
+  POLHO  GUCLU AL    85   30   30   25    18   0   37    65     20.56    -2.1   6/6
+  AHGAZ  AL          85   30   30   25    18   0   16    66     48.66    +0.4   5/6
+  TOASO  GUCLU AL    83   26   30   27    10   0   20    68    287.25    +3.0   6/6
+  ALCAR  AL          82   19   30   33    10   0   27    65    680.00    -2.6   5/6
+  INVES  GUCLU AL    82   31   28   22     0   0   20    54    715.50    +0.1   5/6
+  OZYSR  GUCLU AL    82   32   25   25    38   1   22    74     15.15    +1.0   5/6
+  KRONT  GUCLU AL    81   22   30   29     0   0   34    65     19.40    +7.5   6/6
+  RNPOL  GUCLU AL    81   28   30   22    10   1   26    59      2.36    -3.7   3/6
+  HRKET  AL          80   28   26   26     0   0   12    52      7.54    -3.3   3/6
+  KRPLS  AL          80   28   26   26     0   0   11    59     11.32    +3.1   4/6
+  CCOLA  AL          80   27   24   28    16   1   14    54     80.20    +0.9   2/6
+  MPARK  izle        80   20   29   31     0   0   17    55    442.00    -1.2   4/6
+  CELHA  AL          76   29   26   21     0   0   15    62     32.28    +0.2   4/6
+  RTALB  AL          75   14   28   34    28   0   27    76      2.64    +3.5   6/6
+  BANVT  AL          74   15   30   29    12   0   34    65    132.50    -9.4   5/6
+  SANFM  AL          74   18   30   26    10   1   25    61      5.81    -4.8   6/6
+  ALARK  izle        73   25   23   24    46   4   12    53    105.60    +2.9   3/6
+  BIMAS  izle        72   14   29   29     0   0   15    58    392.25    +2.5   4/6
+  HKTM   AL          71   24   24   24    22   2   16    56     12.84    -1.7   3/6
+  ENTRA  AL          69   17   29   23     0   0   15    57      4.62    +2.7   5/6
+  DZGYO  AL          69   19   27   23    22   2   25    51      7.22    +1.5   3/6
+  MHRGY  AL          69   17   29   22     0   0   22    55      2.10    -2.3   4/6
+  TAVHL  AL          68   23   23   22     0   0   12    50    286.00    +2.5   0/6
+  EGEGY  AL          68   17   28   24     0   0   22    54     19.38    -6.9   4/6
+  INTEK  AL          68   12   30   25    10   0   23    67    188.00    +8.7   6/6
+  KRGYO  izle        67   20   27   19    32   3   13    53      3.44    +1.2   4/6
+  MERKO  AL          66   10   30   26    30   2   18    70      1.03    +8.4   5/6
+  EFOR   AL          65   10   29   26     0   0   16    60     14.20    -5.5   4/6
+  DOHOL  AL          63   15   30   18    22   0   38    67     17.87    -0.8   6/6
+  SMART  izle        63   20   30   13    32   3   36    61     20.34    +9.9   4/6
+  KUVVA  AL          61   15   28   18     0   0   38    69     77.05   +10.0   6/6
+  RUZYE  AL          61   14   28   19     0   0   28    59      4.68   -10.0   5/6
+  ANGEN  AL          60   13   29   18    18   0   26    63      7.00    -4.5   6/6
+  GOZDE  izle        59   15   27   17     6   0   33    61     16.25    +3.0   5/6
+  TTRAK  izle        59   15   25   19     0   0   46    58    342.25    +2.6   6/6
+  BAHKM  izle        59   21   24   14    42   3   17    50    184.90    +2.2   2/6
+  LILAK  izle        59   15   26   18     0   0   32    58     19.45    +6.0   5/6
+  GMTAS  izle        59   16   25   18    10   1   19    51     47.32    -0.3   4/6
+  KNFRT  izle        58   20   29    9     0   0   32    58      9.25    -7.2   4/6
+  TATGD  izle        57   13   24   20     0   0   24    51     14.47    -1.0   5/6
+  BLUME  izle        57    9   29   19     0   0   16    60     32.56    +1.4   5/6
+  KRTEK  izle        57   12   28   18     0   0   21    59      4.84    +0.6   6/6
+  IZENR  izle        56   12   23   21     0   0   22    51      3.65    -6.6   6/6
+  DGNMO  izle        54   11   27   16    50   5   21    51      5.62    -9.9   6/6
+  GARAN  izle        53   17   22   14    10   1   14    49    138.70    +1.9   2/6
+  DMRGD  izle        53   10   25   17    10   1   28    51      7.14    +7.7   3/6
+  SANEL  izle        52    9   24   18    22   2   16    55     29.00    +0.0   5/6
+  CMENT  izle        52   10   26   15     0   0   18    54    226.10    +0.0   4/6
+  BIGEN  izle        51   15   28    8     8   0   40    67     31.50    -3.3   6/6
+  KTLEV  izle        51   15   26   10    16   1   33    56     11.49    -2.6   4/6
+  TUPRS  izle        50   13   19   18     0   0   16    46    328.25    +1.1   3/6
+  CLEBI  izle        50    4   25   22     6   0   22    54   1238.00    +4.9   6/6
+  EUKYO  izle        50   11   26   12    32   2   21    53      8.88    +2.0   4/6
+  ... ve 535 hisse daha (tamami Excel dosyasinda)
+
+BUGUN YENI SINYAL VEREN: PGSUS, TOASO, KRONT, ENTRA, DZGYO, TAVHL, MERKO, KUVVA
+
+TradingView listesine yapistirmak icin:
+  BIST:BRSAN,BIST:THYAO,BIST:ENERY,BIST:ETILR,BIST:DMLKT,BIST:DOCO,BIST:PGSUS,BIST:POLHO,BIST:AHGAZ,BIST:TOASO,BIST:ALCAR,BIST:INVES,BIST:OZYSR,BIST:KRONT,BIST:RNPOL,BIST:HRKET,BIST:KRPLS,BIST:CCOLA,BIST:MPARK,BIST:CELHA,BIST:RTALB,BIST:BANVT,BIST:SANFM,BIST:ALARK,BIST:BIMAS,BIST:HKTM,BIST:ENTRA,BIST:DZGYO,BIST:MHRGY,BIST:TAVHL,BIST:EGEGY,BIST:INTEK,BIST:KRGYO,BIST:MERKO,BIST:EFOR,BIST:DOHOL,BIST:SMART,BIST:KUVVA,BIST:RUZYE,BIST:ANGEN
+
+Not: 29 hisse 200 gunluk EMA icin yeterli gecmise sahip degil.
+
+Excel dosyasi: sonuclar\konfluans_2026-12-17.csv  (595 satir, 34 sutun)
+
+Sade liste  : sonuclar\firsatlar_2026-12-17.csv
+Renkli sayfa: index.html
