@@ -1,17 +1,21 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 1 hisse ===
+=== AL SINYALI: 4 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  TTRAK    342.25    +2.62       297.08           70.131.132   17.12.2026
+  SELEC    106.40    +5.66        75.57          888.211.666   18.12.2026
+  AKSUE     14.68    +9.96        11.35           46.156.328   18.12.2026
+  PCILT     28.02    +1.97        24.52           16.144.816   18.12.2026
+  SAMAT      3.70    +6.02         2.89            6.262.050   18.12.2026
 
-=== SAT SINYALI: 3 hisse ===
+=== SAT SINYALI: 4 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  SAYAS     36.26    -2.58        43.52           33.703.561   17.12.2026
-  IHGZT      0.76    -1.30         0.88            8.430.973   17.12.2026
-  BFREN     88.80    -0.34        99.03            8.172.708   17.12.2026
+  ENERY     15.00    -7.75        16.63        1.577.922.135   18.12.2026
+  AHGAZ     43.96    -9.66        50.48          815.362.255   18.12.2026
+  KUYAS      8.82    -7.64        11.76          113.181.292   18.12.2026
+  ASUZU     34.70    -5.35        41.67           16.514.112   18.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:TTRAK
+  BIST:SELEC,BIST:AKSUE,BIST:PCILT,BIST:SAMAT
 
-CSV yazildi: sonuclar\supertrend_2026-12-17.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-18.csv  (Excel ile acilabilir)
