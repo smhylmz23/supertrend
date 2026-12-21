@@ -1,0 +1,24 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 6 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  BIMAS    397.75    +1.86       365.50        2.739.960.935   21.12.2026
+  CLEBI   1276.00    +2.99      1133.98           54.297.628   21.12.2026
+  KLSYN     14.59    +1.46        13.10           51.870.981   21.12.2026
+  ADEL      19.42    +9.97        16.09           48.008.337   21.12.2026
+  LXGYO      5.24    +2.75         4.25           18.086.746   21.12.2026
+  ATAGY      6.42    +3.05         5.07            1.591.910   21.12.2026
+
+=== SAT SINYALI: 5 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  KTLEV     10.25    -6.90        14.53        6.841.386.926   21.12.2026
+  ECILC     42.56    -1.62        48.04          160.266.702   21.12.2026
+  EPLAS      4.30    -5.08         5.31           11.973.200   21.12.2026
+  IZINV     20.38    -7.03        25.19            8.607.534   21.12.2026
+  BOBET     13.60    -0.80        15.31            6.790.847   21.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:BIMAS,BIST:CLEBI,BIST:KLSYN,BIST:ADEL,BIST:LXGYO,BIST:ATAGY
+
+CSV yazildi: sonuclar\supertrend_2026-12-21.csv  (Excel ile acilabilir)

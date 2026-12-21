@@ -1,52 +1,53 @@
 sira;hisse;karar;skor;risk;potansiyel_%;osilator;temel;bilanco;haber;analist_hedef;haber_7gun
-1;DMLKT;GÜÇLÜ AL;94;düşük (18);2,3;6/6;yok;yok;pozitif;32,51;5
-2;THYAO;GÜÇLÜ AL;91;düşük (16);0,7;5/6;pozitif;notr;pozitif;452,05;6
-3;PGSUS;GÜÇLÜ AL;90;orta (38);0,8;5/6;negatif;pozitif;pozitif;235,81;7
-4;TOASO;GÜÇLÜ AL;85;düşük (10);1,2;6/6;notr;pozitif;pozitif;449,13;5
-5;POLHO;GÜÇLÜ AL;83;düşük (8);13,5;5/6;negatif;negatif;yok;;0
-6;RNPOL;GÜÇLÜ AL;81;düşük (18);7,5;3/6;notr;negatif;yok;;0
-7;OZYSR;GÜÇLÜ AL;81;düşük (20);1,9;5/6;negatif;notr;yok;;1
-8;DOCO;GÜÇLÜ AL;77;düşük (10);1,7;4/6;notr;pozitif;yok;;0
-9;BRSAN;AL;87;düşük (6);2,9;5/6;notr;pozitif;pozitif;901,25;1
-10;KRPLS;AL;86;düşük (0);10,9;5/6;notr;negatif;yok;;0
-11;HKTM;AL;86;orta (22);2,7;2/6;negatif;notr;yok;;0
-12;SANFM;AL;82;düşük (20);0,0;5/6;notr;pozitif;yok;;0
-13;INVES;AL;81;düşük (12);11,4;2/6;negatif;notr;yok;;0
-14;FLAP;AL;81;düşük (0);13,7;4/6;negatif;notr;yok;;0
-15;CCOLA;AL;79;düşük (10);5,3;4/6;notr;pozitif;pozitif;123,85;3
-16;HRKET;AL;76;düşük (0);31,0;4/6;negatif;notr;yok;;0
-17;CELHA;AL;74;düşük (0);12,2;2/6;negatif;notr;yok;;1
-18;RTALB;AL;74;düşük (0);17,6;5/6;notr;notr;yok;;0
-19;ALCAR;AL;73;düşük (8);5,9;5/6;negatif;negatif;yok;;0
-20;KRONT;AL;72;düşük (8);15,7;6/6;pozitif;pozitif;yok;;1
-21;ENTRA;AL;72;düşük (0);9,5;5/6;negatif;negatif;notr;7,13;1
-22;INTEK;AL;72;düşük (20);2,3;6/6;negatif;yok;yok;;0
-23;ETILR;AL;71;düşük (0);24,5;6/6;negatif;notr;yok;;2
-24;MHRGY;AL;71;düşük (0);9,8;3/6;pozitif;notr;yok;;0
-25;EFOR;AL;65;düşük (0);28,3;4/6;notr;notr;yok;;1
-26;RUZYE;AL;65;düşük (0);13,2;4/6;negatif;notr;yok;;0
-27;TTRAK;AL;63;düşük (0);18,4;5/6;negatif;negatif;notr;584,13;1
-28;BANVT;AL;63;düşük (12);23,1;5/6;negatif;notr;yok;;0
-29;SAMAT;AL;61;düşük (0);17,8;6/6;pozitif;pozitif;yok;;0
-30;ALARK;İZLE;83;yüksek (46);4,0;4/6;pozitif;notr;pozitif;175,94;2
-31;MERKO;İZLE;74;yüksek (50);0,0;5/6;notr;notr;yok;;0
-32;DGNMO;İZLE;68;yüksek (46);9,4;6/6;negatif;negatif;yok;;1
-33;SMART;İZLE;62;yüksek (46);15,2;5/6;negatif;notr;yok;;1
-34;SELEC;İZLE;60;düşük (0);18,4;6/6;notr;notr;notr;138,00;0
-35;KRTEK;İZLE;58;düşük (0);34,3;6/6;negatif;notr;yok;;0
-36;DOHOL;İZLE;58;düşük (10);14,9;5/6;pozitif;notr;pozitif;32,27;5
-37;TAVHL;İZLE;58;düşük (0);9,4;0/6;notr;notr;pozitif;432,76;1
-38;GOZDE;İZLE;57;düşük (0);22,5;5/6;notr;notr;yok;;0
-39;KUVVA;İZLE;56;düşük (12);49,8;5/6;negatif;notr;yok;;1
-40;PCILT;İZLE;56;düşük (6);17,7;6/6;pozitif;notr;yok;;2
-41;DMRGD;İZLE;56;düşük (10);37,0;4/6;pozitif;notr;yok;;0
-42;AKSUE;İZLE;56;düşük (0);26,8;5/6;pozitif;yok;yok;;0
-43;KNFRT;İZLE;55;düşük (0);46,6;4/6;negatif;pozitif;yok;;1
-44;BALSU;İZLE;55;düşük (0);36,4;6/6;yok;negatif;yok;;0
-45;BLUME;İZLE;54;düşük (0);24,7;3/6;negatif;notr;yok;;0
-46;ANGEN;İZLE;54;düşük (6);36,5;5/6;negatif;yok;yok;;0
-47;DZGYO;İZLE;53;orta (22);14,7;1/6;pozitif;notr;yok;;0
-48;LILAK;İZLE;53;düşük (0);37,5;5/6;pozitif;negatif;pozitif;50,27;2
-49;CMENT;İZLE;52;düşük (0);6,8;3/6;pozitif;notr;yok;;0
-50;IMASM;İZLE;51;düşük (10);15,5;5/6;notr;notr;yok;;1
-51;EMNIS;İZLE;51;düşük (0);8,8;5/6;pozitif;notr;yok;;0
+1;DMLKT;GÜÇLÜ AL;95;düşük (0);2,9;5/6;yok;yok;pozitif;32,35;5
+2;DOCO;GÜÇLÜ AL;92;orta (28);0,4;6/6;notr;pozitif;yok;;0
+3;PGSUS;GÜÇLÜ AL;90;orta (38);0,7;6/6;negatif;pozitif;pozitif;236,21;7
+4;THYAO;GÜÇLÜ AL;89;düşük (20);1,3;6/6;pozitif;notr;pozitif;448,98;6
+5;KRONT;GÜÇLÜ AL;87;düşük (10);9,5;6/6;pozitif;pozitif;yok;;1
+6;TOASO;GÜÇLÜ AL;83;düşük (20);0,1;6/6;notr;pozitif;pozitif;449,13;5
+7;MHRGY;GÜÇLÜ AL;79;düşük (8);5,4;4/6;pozitif;notr;yok;;0
+8;FLAP;AL;88;düşük (0);9,7;5/6;negatif;notr;yok;;0
+9;KRPLS;AL;87;düşük (0);7,2;5/6;notr;negatif;yok;;0
+10;BRSAN;AL;85;düşük (0);2,7;5/6;notr;pozitif;pozitif;901,25;2
+11;SANFM;AL;83;düşük (20);0,6;5/6;notr;pozitif;yok;;0
+12;CELHA;AL;79;düşük (0);16,5;0/6;negatif;notr;yok;;0
+13;HRKET;AL;77;düşük (8);27,2;5/6;negatif;notr;yok;;0
+14;BANVT;AL;76;düşük (10);11,9;5/6;negatif;notr;yok;;0
+15;BIMAS;AL;75;düşük (0);8,0;5/6;notr;pozitif;pozitif;518,61;6
+16;ALCAR;AL;74;düşük (10);5,5;4/6;negatif;negatif;yok;;0
+17;RTALB;AL;73;düşük (10);7,3;5/6;notr;notr;yok;;0
+18;RNPOL;AL;73;düşük (10);11,7;2/6;notr;negatif;yok;;0
+19;PCILT;AL;72;düşük (0);13,9;6/6;pozitif;notr;yok;;1
+20;HKTM;AL;72;orta (22);6,7;1/6;negatif;notr;yok;;0
+21;RUZYE;AL;71;düşük (8);2,3;4/6;negatif;notr;yok;;0
+22;INTEK;AL;70;orta (28);2,7;6/6;negatif;yok;yok;;0
+23;POLHO;AL;69;düşük (0);20,4;4/6;negatif;negatif;yok;;0
+24;SELEC;AL;69;düşük (0);4,5;6/6;notr;notr;notr;138,00;0
+25;DOHOL;AL;68;düşük (6);11,2;5/6;pozitif;notr;pozitif;33,85;5
+26;TAVHL;AL;67;düşük (0);8,6;4/6;notr;notr;pozitif;432,76;1
+27;MERKO;AL;67;orta (34);8,6;5/6;notr;notr;yok;;1
+28;KNFRT;AL;64;düşük (0);37,0;4/6;negatif;pozitif;yok;;0
+29;ENTRA;AL;63;düşük (0);11,4;5/6;negatif;negatif;notr;7,13;1
+30;CLEBI;AL;63;düşük (0);10,1;6/6;notr;notr;yok;;0
+31;GOZDE;AL;62;düşük (0);20,7;6/6;notr;notr;yok;;0
+32;DMRGD;AL;61;düşük (10);25,3;5/6;pozitif;notr;yok;;0
+33;SAMAT;AL;60;düşük (0);16,7;5/6;pozitif;pozitif;yok;;0
+34;OZYSR;İZLE;92;yüksek (45);0,0;6/6;negatif;notr;yok;;0
+35;ALARK;İZLE;85;orta (40);3,9;4/6;pozitif;notr;pozitif;175,94;1
+36;KLSYN;İZLE;81;yüksek (44);14,9;4/6;negatif;notr;yok;;0
+37;SANEL;İZLE;59;orta (22);21,1;4/6;pozitif;notr;yok;;0
+38;BALSU;İZLE;57;düşük (0);33,1;5/6;yok;negatif;yok;;0
+39;EGEGY;İZLE;57;düşük (0);5,8;2/6;notr;pozitif;yok;;1
+40;CCOLA;İZLE;57;düşük (16);9,1;0/6;notr;pozitif;pozitif;123,85;3
+41;TTRAK;İZLE;56;düşük (0);18,4;5/6;negatif;negatif;notr;584,13;1
+42;ARTMS;İZLE;56;düşük (8);38,7;4/6;pozitif;notr;yok;;0
+43;TATGD;İZLE;55;düşük (0);18,7;4/6;pozitif;notr;yok;;0
+44;YUNSA;İZLE;55;orta (40);8,6;4/6;pozitif;pozitif;yok;;0
+45;SMART;İZLE;53;orta (32);21,6;3/6;negatif;notr;yok;;0
+46;IMASM;İZLE;52;düşük (10);14,8;5/6;notr;notr;yok;;1
+47;MOBTL;İZLE;52;düşük (6);19,7;4/6;notr;notr;yok;;0
+48;ETILR;İZLE;52;düşük (0);38,2;3/6;negatif;notr;yok;;1
+49;CMENT;İZLE;51;düşük (0);7,0;4/6;pozitif;notr;yok;;0
+50;ADEL;İZLE;51;düşük (0);40,3;6/6;negatif;negatif;yok;;1
+51;KRTEK;İZLE;51;düşük (12);47,7;4/6;negatif;notr;yok;;0
+52;BIGEN;İZLE;51;düşük (8);94,7;4/6;negatif;notr;yok;;0

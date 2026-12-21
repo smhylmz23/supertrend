@@ -1,21 +1,24 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 4 hisse ===
+=== AL SINYALI: 6 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  SELEC    106.40    +5.66        75.57          888.211.666   18.12.2026
-  AKSUE     14.68    +9.96        11.35           46.156.328   18.12.2026
-  PCILT     28.02    +1.97        24.52           16.144.816   18.12.2026
-  SAMAT      3.70    +6.02         2.89            6.262.050   18.12.2026
+  BIMAS    397.75    +1.86       365.50        2.739.960.935   21.12.2026
+  CLEBI   1276.00    +2.99      1133.98           54.297.628   21.12.2026
+  KLSYN     14.59    +1.46        13.10           51.870.981   21.12.2026
+  ADEL      19.42    +9.97        16.09           48.008.337   21.12.2026
+  LXGYO      5.24    +2.75         4.25           18.086.746   21.12.2026
+  ATAGY      6.42    +3.05         5.07            1.591.910   21.12.2026
 
-=== SAT SINYALI: 4 hisse ===
+=== SAT SINYALI: 5 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  ENERY     15.00    -7.75        16.63        1.577.922.135   18.12.2026
-  AHGAZ     43.96    -9.66        50.48          815.362.255   18.12.2026
-  KUYAS      8.82    -7.64        11.76          113.181.292   18.12.2026
-  ASUZU     34.70    -5.35        41.67           16.514.112   18.12.2026
+  KTLEV     10.25    -6.90        14.53        6.841.386.926   21.12.2026
+  ECILC     42.56    -1.62        48.04          160.266.702   21.12.2026
+  EPLAS      4.30    -5.08         5.31           11.973.200   21.12.2026
+  IZINV     20.38    -7.03        25.19            8.607.534   21.12.2026
+  BOBET     13.60    -0.80        15.31            6.790.847   21.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:SELEC,BIST:AKSUE,BIST:PCILT,BIST:SAMAT
+  BIST:BIMAS,BIST:CLEBI,BIST:KLSYN,BIST:ADEL,BIST:LXGYO,BIST:ATAGY
 
-CSV yazildi: sonuclar\supertrend_2026-12-18.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-21.csv  (Excel ile acilabilir)
