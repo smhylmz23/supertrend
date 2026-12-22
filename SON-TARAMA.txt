@@ -1,24 +1,26 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 6 hisse ===
+=== AL SINYALI: 3 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  BIMAS    397.75    +1.86       365.50        2.739.960.935   21.12.2026
-  CLEBI   1276.00    +2.99      1133.98           54.297.628   21.12.2026
-  KLSYN     14.59    +1.46        13.10           51.870.981   21.12.2026
-  ADEL      19.42    +9.97        16.09           48.008.337   21.12.2026
-  LXGYO      5.24    +2.75         4.25           18.086.746   21.12.2026
-  ATAGY      6.42    +3.05         5.07            1.591.910   21.12.2026
+  ASELS    360.25    +0.49       325.49       10.895.802.679   22.12.2026
+  HURGZ      3.88    +9.92         3.06           96.645.814   22.12.2026
+  AAGYO      7.52    +2.31         6.64           55.988.927   22.12.2026
 
-=== SAT SINYALI: 5 hisse ===
+=== SAT SINYALI: 10 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  KTLEV     10.25    -6.90        14.53        6.841.386.926   21.12.2026
-  ECILC     42.56    -1.62        48.04          160.266.702   21.12.2026
-  EPLAS      4.30    -5.08         5.31           11.973.200   21.12.2026
-  IZINV     20.38    -7.03        25.19            8.607.534   21.12.2026
-  BOBET     13.60    -0.80        15.31            6.790.847   21.12.2026
+  BTCIM      1.48    -8.64         1.87          338.983.752   22.12.2026
+  ISKPL      2.31    -6.48         2.88           45.275.649   22.12.2026
+  KATMR      1.03    -4.63         1.22           39.749.428   22.12.2026
+  INVES    627.00    -3.76       750.34           21.816.465   22.12.2026
+  OTTO      67.90    -6.79        86.24           11.143.748   22.12.2026
+  PLTUR     13.06    -3.55        15.31            7.772.254   22.12.2026
+  BAKAB     22.20    -6.17        26.16            7.234.714   22.12.2026
+  PENTA      7.85    -4.50         8.95            6.471.430   22.12.2026
+  IHEVA      1.44    -7.10         2.00            6.414.386   22.12.2026
+  DOFER     16.09    -1.05        18.26            3.650.210   22.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:BIMAS,BIST:CLEBI,BIST:KLSYN,BIST:ADEL,BIST:LXGYO,BIST:ATAGY
+  BIST:ASELS,BIST:HURGZ,BIST:AAGYO
 
-CSV yazildi: sonuclar\supertrend_2026-12-21.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-22.csv  (Excel ile acilabilir)
