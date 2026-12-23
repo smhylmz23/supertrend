@@ -1,26 +1,27 @@
 
 SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
 
-=== AL SINYALI: 3 hisse ===
+=== AL SINYALI: 4 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  ASELS    360.25    +0.49       325.49       10.895.802.679   22.12.2026
-  HURGZ      3.88    +9.92         3.06           96.645.814   22.12.2026
-  AAGYO      7.52    +2.31         6.64           55.988.927   22.12.2026
+  ISCTR     12.21    +8.73        10.86       11.890.485.399   23.12.2026
+  GLYHO     15.26    +4.09        13.48          103.914.588   23.12.2026
+  GOKNR     11.63    +8.29         9.84           75.662.698   23.12.2026
+  DEVA      69.95    +1.38        61.38           26.966.704   23.12.2026
 
 === SAT SINYALI: 10 hisse ===
   HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
-  BTCIM      1.48    -8.64         1.87          338.983.752   22.12.2026
-  ISKPL      2.31    -6.48         2.88           45.275.649   22.12.2026
-  KATMR      1.03    -4.63         1.22           39.749.428   22.12.2026
-  INVES    627.00    -3.76       750.34           21.816.465   22.12.2026
-  OTTO      67.90    -6.79        86.24           11.143.748   22.12.2026
-  PLTUR     13.06    -3.55        15.31            7.772.254   22.12.2026
-  BAKAB     22.20    -6.17        26.16            7.234.714   22.12.2026
-  PENTA      7.85    -4.50         8.95            6.471.430   22.12.2026
-  IHEVA      1.44    -7.10         2.00            6.414.386   22.12.2026
-  DOFER     16.09    -1.05        18.26            3.650.210   22.12.2026
+  BANVT    118.70    -8.69       163.31           76.581.916   23.12.2026
+  KCAER      8.91    -2.30         9.94           75.803.616   23.12.2026
+  TMPOL     56.95    -3.47        77.04           47.339.232   23.12.2026
+  SEGMN     13.33    -5.46        16.93           23.118.939   23.12.2026
+  MAKTK      4.36    -8.98         5.52           21.908.560   23.12.2026
+  IZENR      3.12    -2.19         3.79           17.551.604   23.12.2026
+  KRTEK      3.73    -7.44         4.94           14.422.694   23.12.2026
+  KONTR      1.66    -2.35         1.92            2.199.629   23.12.2026
+  AKYHO      1.29    -3.73         1.57            1.082.461   23.12.2026
+  CMENT    217.90    -3.16       227.64              612.299   23.12.2026
 
 TradingView listesine yapistirmak icin:
-  BIST:ASELS,BIST:HURGZ,BIST:AAGYO
+  BIST:ISCTR,BIST:GLYHO,BIST:GOKNR,BIST:DEVA
 
-CSV yazildi: sonuclar\supertrend_2026-12-22.csv  (Excel ile acilabilir)
+CSV yazildi: sonuclar\supertrend_2026-12-23.csv  (Excel ile acilabilir)
