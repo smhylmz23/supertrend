@@ -1,0 +1,30 @@
+
+SUPERTREND TARAYICI  -  ATR 10 / Carpan 3 / Periyot 1D
+
+=== AL SINYALI: 16 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  ECILC     47.50    +6.60        41.08          983.344.050   25.12.2026
+  HALKB     38.90    +0.99        34.66          512.110.759   25.12.2026
+  ALTNY     11.70    +4.84         9.85          267.559.087   25.12.2026
+  ECZYT    145.50    +4.75       124.47          222.540.068   25.12.2026
+  USHOL     54.50    +4.01        44.56           62.577.227   25.12.2026
+  LKMNH      9.52    +9.93         8.06           61.103.244   25.12.2026
+  ANSGR     22.38    +4.48        19.61           58.609.706   25.12.2026
+  RAYSG     89.45    +2.58        72.79           56.650.653   25.12.2026
+  ULUUN      5.61    +2.00         4.95           54.317.866   25.12.2026
+  MEDTR     18.16    +9.99        15.19           50.283.024   25.12.2026
+  PENGD      5.93    +5.52         5.02           38.256.345   25.12.2026
+  SOKE       6.90    +2.53         5.79           28.090.231   25.12.2026
+  ZRGYO     18.70   +10.00        16.08           26.488.101   25.12.2026
+  LIDFA      1.61    +3.87         1.40            4.867.524   25.12.2026
+  GLRYH      1.26    +9.57         1.04            3.156.170   25.12.2026
+  SEYKM      2.43    +9.95         1.99            2.654.811   25.12.2026
+
+=== SAT SINYALI: 1 hisse ===
+  HISSE   KAPANIS      DEG%    ST CIZGISI     ISLEM HACMI (TL)   TARIH
+  INTEK    164.00    -9.69       201.56              875.596   25.12.2026
+
+TradingView listesine yapistirmak icin:
+  BIST:ECILC,BIST:HALKB,BIST:ALTNY,BIST:ECZYT,BIST:USHOL,BIST:LKMNH,BIST:ANSGR,BIST:RAYSG,BIST:ULUUN,BIST:MEDTR,BIST:PENGD,BIST:SOKE,BIST:ZRGYO,BIST:LIDFA,BIST:GLRYH,BIST:SEYKM
+
+CSV yazildi: sonuclar\supertrend_2026-12-25.csv  (Excel ile acilabilir)

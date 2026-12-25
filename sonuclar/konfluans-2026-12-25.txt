@@ -1,0 +1,79 @@
+
+BIST KONFLUANS TARAYICI  —  TradingView gostergelerinizin birebir karsiligi
+
+=== TUM HISSELER : 596 hisse ===
+
+  HISSE   DURUM     SKOR  TRD  MOM  HCM  RISK UYM  ADX   RSI  KAPANIS   DEG%   OSILATOR
+  OZYSR  GUCLU AL    97   34   30   33    30   1   29    65     16.27    -1.3   4/6
+  MHRGY  GUCLU AL    94   30   29   35    28   0   31    75      2.74    +4.2   6/6
+  KRPLS  AL          93   30   30   32     0   0   18    60     11.86    -2.3   4/6
+  THYAO  GUCLU AL    89   34   30   25    10   0   27    61    337.25    -0.9   5/6
+  KRONT  GUCLU AL    88   30   30   28    28   0   40    71     21.92    +1.5   6/6
+  DMLKT  GUCLU AL    88   35   28   25    10   1   37    64      7.03    +0.0   5/6
+  ENERY  AL          88   29   30   29    20   0   19    70     16.96    +1.6   5/6
+  ISCTR  GUCLU AL    87   23   29   35    28   0   36    73     13.60    +4.8   6/6
+  MPARK  izle        84   21   29   34    14   0   16    57    448.00    +2.2   4/6
+  ASELS  AL          84   30   30   24     0   0   17    62    364.25    -0.3   4/6
+  TOASO  GUCLU AL    83   29   30   25    10   0   27    64    286.50    -1.5   4/6
+  DMRGD  GUCLU AL    83   28   30   25    20   1   25    70      9.45    -0.8   5/6
+  ANGEN  GUCLU AL    81   30   26   25    35   0   37    80     10.26   +10.0   6/6
+  FLAP   GUCLU AL    80   28   30   22     0   0   25    59      2.83    -1.7   5/6
+  DZGYO  AL          80   22   29   28     0   0   19    57      7.62    +5.8   5/6
+  RTALB  GUCLU AL    79   30   24   25    35   0   46    83      3.80    +9.8   6/6
+  KRGYO  AL          79   28   29   22     0   0   11    58      3.64    -2.9   5/6
+  DOCO   GUCLU AL    79   33   24   21     0   0   25    56  13225.00    +0.1   2/6
+  RNPOL  GUCLU AL    78   26   26   26    10   1   21    58      2.40    +2.1   4/6
+  PGSUS  GUCLU AL    78   24   30   24     0   0   32    58    164.00    -0.7   4/6
+  ALCAR  AL          78   23   30   25    18   0   34    66    695.00    +0.7   5/6
+  ZRGYO  AL          77   17   30   31     0   0   28    65     18.70   +10.0   6/6
+  GOZDE  AL          77   15   30   32    18   0   39    72     17.95    +4.4   6/6
+  DEVA   GUCLU AL    77   20   30   27     0   0   22    67     76.80    +3.6   6/6
+  KLSYN  GUCLU AL    77   25   30   21     0   0   23    68     15.06    -0.6   5/6
+  AHGAZ  izle        76   21   30   25    10   0   14    63     50.00    +1.4   5/6
+  DGNMO  izle        75   21   30   24    40   5   20    59      6.41    -0.9   5/6
+  POLHO  AL          74   30   30   14    18   0   38    64     22.02    -0.2   6/6
+  ALARK  izle        73   24   25   24    40   4   10    51    105.20    +0.3   3/6
+  CELHA  AL          73   28   25   20     0   0   14    53     31.46    +1.6   2/6
+  BIMAS  AL          73   28   29   15     8   0   15    57    393.00    -0.4   4/6
+  GLYHO  AL          71   22   29   20     0   0   35    64     15.81    +1.1   6/6
+  DOHOL  AL          69   18   30   21    26   0   34    72     18.76    +2.2   6/6
+  BRSAN  AL          66   28   22   16     0   0   13    53    675.50    +0.8   2/6
+  MERKO  AL          65   20   27   18    22   2   31    53      0.99   -10.0   5/6
+  ENTRA  AL          62   15   26   21     0   0   11    52      4.58    -0.9   5/6
+  FRIGO  izle        62    7   29   26     0   0   19    60      2.28    +4.6   5/6
+  ARFYE  AL          62   13   28   21    10   1   25    61     12.91    -1.9   6/6
+  MEDTR  AL          61   10   28   24    32   2   17    62     18.16   +10.0   5/6
+  ISSEN  AL          61   15   28   18     0   0   32    62      4.79    +7.2   6/6
+  TAVHL  izle        61   21   18   22     0   0    9    47    281.50    -0.5   1/6
+  TRILC  AL          61   15   28   18     0   0   39    64      0.73    +9.0   6/6
+  SELEC  AL          61   14   30   17    10   0   27    67    125.00    +9.3   6/6
+  TATGD  AL          61   11   28   22    18   1   19    58     15.08    +1.5   5/6
+  ALTNY  AL          61   11   29   21     8   0   21    62     11.70    +4.8   6/6
+  RUZYE  AL          61   20   28   12     8   0   31    58      4.90    -1.6   4/6
+  ATAGY  AL          60   15   27   18     0   0   35    65      7.03    +4.1   5/6
+  GOKNR  AL          60   15   27   18     0   0   34    64     12.21    +3.5   6/6
+  EFOR   izle        60   11   30   19     8   0   16    62     14.99    +4.8   5/6
+  BAHKM  izle        60   20   22   17    32   3   13    49    184.50   -10.0   3/6
+  ONCSM  izle        59    8   28   23     0   0   13    62      7.99    +9.9   5/6
+  TUPRS  izle        59   14   25   20     0   0   15    54    345.25    -0.9   4/6
+  BALSU  izle        57   14   30   14     0   0   27    63      7.70    +2.7   5/6
+  SANFM  izle        57   18   24   15    10   1   26    57      5.90    +5.0   3/6
+  SMART  izle        57   20   26   11    32   3   36    57     19.71   +10.0   4/6
+  ECILC  izle        56   15   23   18    10   0   33    56     47.50    +6.6   6/6
+  LKMNH  izle        55   15   22   18     0   0   38    61      9.52    +9.9   6/6
+  BORSK  izle        55   10   25   20     0   0   18    59      4.74    -0.8   5/6
+  EGEPO  izle        54   11   25   18     0   0   20    63      4.68    +9.9   6/6
+  ANSGR  izle        54   12   29   14     0   0   21    63     22.38    +4.5   6/6
+  ... ve 536 hisse daha (tamami Excel dosyasinda)
+
+BUGUN YENI SINYAL VEREN: ISCTR, DZGYO, ZRGYO, DEVA, MEDTR, ISSEN, TRILC, SELEC, TATGD, ALTNY, ATAGY, GOKNR
+
+TradingView listesine yapistirmak icin:
+  BIST:OZYSR,BIST:MHRGY,BIST:KRPLS,BIST:THYAO,BIST:KRONT,BIST:DMLKT,BIST:ENERY,BIST:ISCTR,BIST:MPARK,BIST:ASELS,BIST:TOASO,BIST:DMRGD,BIST:ANGEN,BIST:FLAP,BIST:DZGYO,BIST:RTALB,BIST:KRGYO,BIST:DOCO,BIST:RNPOL,BIST:PGSUS,BIST:ALCAR,BIST:ZRGYO,BIST:GOZDE,BIST:DEVA,BIST:KLSYN,BIST:AHGAZ,BIST:DGNMO,BIST:POLHO,BIST:ALARK,BIST:CELHA,BIST:BIMAS,BIST:GLYHO,BIST:DOHOL,BIST:BRSAN,BIST:MERKO,BIST:ENTRA,BIST:FRIGO,BIST:ARFYE,BIST:MEDTR,BIST:ISSEN
+
+Not: 28 hisse 200 gunluk EMA icin yeterli gecmise sahip degil.
+
+Excel dosyasi: sonuclar\konfluans_2026-12-25.csv  (596 satir, 34 sutun)
+
+Sade liste  : sonuclar\firsatlar_2026-12-25.csv
+Renkli sayfa: index.html
